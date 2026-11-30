@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La*Bell 事前アンケート</title>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7fcfd;--card:#fff;--ink:#3d4a4f;--sub:#7a8a90;--blue:#A2E8FF;--blue-d:#4fb8d6;--gold:#b8962e;--gold-l:#FFD700;--line:#e3eef1}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#eaf9ff,#f7fcfd 220px);color:var(--ink);font-family:"Zen Maru Gothic",sans-serif;line-height:1.7}
+.wrap{max-width:560px;margin:0 auto;padding:16px 16px 110px}
+header{text-align:center;padding:18px 0 6px}
+header .logo{font-size:24px;font-weight:700;letter-spacing:.06em}header .logo span{color:var(--gold)}
+header .logo-img{display:none;max-width:180px;max-height:80px;margin:0 auto 4px}
+header p{margin:2px 0 0;color:var(--sub);font-size:13px}
+.prog{position:sticky;top:0;z-index:5;background:rgba(247,252,253,.95);padding:10px 0 8px}
+.prog .bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.prog .bar b{display:block;height:100%;background:var(--blue-d);transition:width .3s}
+.prog p{margin:4px 0 0;font-size:12px;color:var(--sub);display:flex;justify-content:space-between}
+.card{background:var(--card);border-radius:18px;padding:18px;margin:12px 0;box-shadow:0 2px 12px rgba(79,184,214,.10)}
+h2{font-size:17px;margin:0 0 6px;display:flex;align-items:center;gap:6px}
+h2::before{content:"";width:6px;height:18px;border-radius:3px;background:var(--blue)}
+.lead{font-size:13.5px;color:var(--sub);margin:0 0 8px}
+input{font:inherit;padding:11px;border:1.5px solid var(--line);border-radius:12px;width:100%;background:#fff;color:var(--ink)}
+label{font-size:13px;color:var(--sub);display:block;margin:10px 0 4px}
+.nav{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.97);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.nav div{max-width:560px;margin:0 auto;display:flex;gap:8px}
+button.nx,button.bk{font:inherit;font-weight:700;border:none;border-radius:999px;padding:13px 18px;cursor:pointer;font-size:15px}
+.nx{flex:1;background:linear-gradient(135deg,var(--gold-l),#f3c94d);color:#5a4500}.bk{background:#fff;border:1.5px solid var(--line)!important;color:var(--sub)}
+.chk-item{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;margin:6px 0;cursor:pointer;font-size:14px;user-select:none}
+.chk-item.on{background:#e9f9ff;border-color:var(--blue-d)}
+.chk-item .bx{flex:none;width:20px;height:20px;border-radius:6px;border:1.5px solid #b9d6de;display:flex;align-items:center;justify-content:center;font-size:13px;color:#fff;margin-top:1px}
+.chk-item.on .bx{background:var(--blue-d);border-color:var(--blue-d)}
+.err{color:#c0563f;font-size:13px;min-height:18px;margin:6px 0 0}
+.send{display:block;width:100%;text-align:center;text-decoration:none;font-weight:700;border-radius:999px;padding:14px;margin:10px 0;font-size:15px;border:none;cursor:pointer;font-family:inherit}
+.send.line{background:#06c755;color:#fff}.send.copy{background:#fff;border:1.5px solid var(--line);color:var(--ink)}
+.sum{font-size:13.5px;background:#f6fcfe;border-radius:12px;padding:10px 12px}
+.note{font-size:12px;color:var(--sub)}
+.nays{display:grid;grid-template-columns:1fr 1fr;gap:6px}.nb{font:inherit;font-size:13.5px;font-weight:700;text-align:left;display:flex;align-items:center;gap:6px;padding:10px 10px;border-radius:14px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.nb span{font-size:17px}.nb.on{background:#e9f9ff;border-color:var(--blue-d)}
+.qhint{font-size:12px;color:var(--sub);margin:2px 0 6px}.qwarn{font-size:12px;color:#c0563f;min-height:16px;margin:4px 0}
+.ql{font-size:13.5px;margin:12px 0 6px;font-weight:700}
+.opts{display:flex;flex-wrap:wrap;gap:6px}.ob{font:inherit;font-size:13px;padding:7px 13px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;font-weight:500}.ob.on{background:var(--blue);border-color:var(--blue-d);color:#1e5a6b;font-weight:700}
+.scale{display:grid;grid-template-columns:repeat(11,1fr);gap:3px}.sb{font:inherit;font-size:13px;padding:8px 0;border-radius:8px;border:1.5px solid var(--line);background:#fff;cursor:pointer;color:var(--ink)}.sb.on{background:#f4b6a6;border-color:#e08a74;color:#fff;font-weight:700}
+.detc{background:#f8fcfd;border-radius:14px;padding:10px 12px;margin:10px 0}.detc h4{margin:0;font-size:15px}
+.lq{border-bottom:1px dashed var(--line);padding:6px 0 10px}.lopts{display:grid;gap:5px}
+.lb{font:inherit;font-size:13.5px;text-align:left;display:flex;gap:8px;align-items:center;padding:9px 12px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.lb i{flex:none;width:16px;height:16px;border-radius:50%;border:1.5px solid #b9d6de}.lb.on{background:#e9f9ff;border-color:var(--blue-d)}.lb.on i{background:var(--blue-d);border-color:var(--blue-d);box-shadow:inset 0 0 0 3px #fff}
+.ft{font:inherit;width:100%;border:1.5px solid var(--line);border-radius:12px;padding:8px;color:var(--ink)}
+</style></head><body>
+<div class="wrap">
+<header>
+<img class="logo-img" src="logo.png" alt="La*Bell" style="display:block" onerror="this.style.display='none'">
+<p>🌿 ご来店前のアンケート</p></header>
+<div class="prog"><div class="bar"><b id="pb"></b></div><p><span id="pt"></span><span id="pn"></span></p></div>
+<div id="step"></div>
+</div>
+<div class="nav"><div><button type="button" class="bk" id="bk" onclick="move(-1)">もどる</button><button type="button" class="nx" id="nx" onclick="move(1)">次へ</button></div></div>
+<script>
+/* =====================================================
+   ⚙️ 設定:La*Bell公式LINEのID(@から始まるもの)を入れてください
+   例:const LINE_ID = '@123abcde';
+   空のままだと「コピーしてLINEに貼る」方式になります
+   ===================================================== */
+const LINE_ID = '';
+/* ===================================================== */
+const LIFE=[{"n": 1, "sec": "睡眠", "q": "平日の睡眠時間は、平均してどのくらいですか?", "multi": false, "opts": ["5時間未満", "5〜6時間未満", "6〜7時間未満", "7〜8時間未満", "8時間以上"]}, {"n": 2, "sec": "睡眠", "q": "平日、布団に入るのは何時ごろですか?", "multi": false, "opts": ["22時より前", "22〜23時", "23〜24時", "0〜1時", "1時以降", "日によってバラバラ(夜勤・シフト勤務を含む)"]}, {"n": 3, "sec": "睡眠", "q": "平日と休日で、起きる時間はどのくらい違いますか?", "multi": false, "opts": ["ほぼ同じ(30分以内)", "1時間くらい", "2時間くらい", "3時間以上"]}, {"n": 4, "sec": "睡眠", "q": "寝る前にスマホやテレビを見るのは、布団に入る何分前までですか?", "multi": false, "opts": ["寝る1時間以上前にはやめている", "30分〜1時間前まで", "30分前くらいまで", "布団に入ってからも見ている"]}, {"n": 5, "sec": "睡眠", "q": "昼寝や仮眠をとることはありますか?", "multi": false, "opts": ["ほとんどとらない", "20分以内をときどき", "20分以内をほぼ毎日", "30分以上寝てしまうことが多い"]}, {"n": 6, "sec": "水分・飲み物", "q": "水・白湯・ノンカフェインのお茶を、1日にどのくらい飲みますか?(コーヒー・緑茶・ジュース・お酒は除きます。コップ1杯=約200ml)", "multi": false, "opts": ["500ml未満(コップ2杯まで)", "500ml〜1L未満(コップ3〜4杯)", "1〜1.5L未満(コップ5〜7杯)", "1.5〜2L未満(コップ8〜9杯)", "2L以上"]}, {"n": 7, "sec": "水分・飲み物", "q": "コーヒー・緑茶・紅茶・エナジードリンクなど、カフェイン入りの飲み物は1日何杯くらいですか?", "multi": false, "opts": ["ほとんど飲まない", "1杯", "2杯", "3杯", "4杯以上"]}, {"n": 8, "sec": "水分・飲み物", "q": "ふだん飲むものの温度は?", "multi": false, "opts": ["温かいものがほとんど", "常温がほとんど", "温かいものと冷たいものが半々", "冷たいもの(氷入り・冷蔵庫で冷やしたもの)がほとんど"]}, {"n": 9, "sec": "水分・飲み物", "q": "お酒を飲む頻度は?", "multi": false, "opts": ["飲まない", "月に数回", "週1〜2日", "週3〜5日", "ほぼ毎日"]}, {"n": 10, "sec": "水分・飲み物", "q": "水分をとるタイミングで、あてはまるものはどれですか?", "multi": false, "opts": ["朝起きてすぐに1杯飲む習慣がある", "一日を通してこまめに飲んでいる", "のどが渇いてからまとめて飲む", "食事のとき以外はあまり飲まない"]}, {"n": 11, "sec": "食事", "q": "朝ごはんを食べるのは、週に何日くらいですか?", "multi": false, "opts": ["毎日", "週4〜6日", "週1〜3日", "ほとんど食べない(飲み物だけを含む)"]}, {"n": 12, "sec": "食事", "q": "夕食を食べ終えてから寝るまで、だいたい何時間ありますか?", "multi": false, "opts": ["4時間以上", "3〜4時間", "2〜3時間", "1〜2時間", "1時間未満"]}, {"n": 13, "sec": "食事", "q": "1回の食事にかける時間は?", "multi": false, "opts": ["20分以上", "10〜20分", "5〜10分", "5分未満"]}, {"n": 14, "sec": "食事", "q": "お菓子や甘い飲み物(ジュース・甘いカフェラテなど)をとるのは?", "multi": false, "opts": ["ほとんどとらない", "週1〜2回", "週3〜5回", "ほぼ毎日1回", "1日2回以上"]}, {"n": 15, "sec": "食事", "q": "野菜や海藻、きのこを食べるのは?", "multi": false, "opts": ["毎食とる", "1日2食くらい", "1日1食くらい", "食べない日も多い"]}, {"n": 16, "sec": "食事", "q": "外食・コンビニ・お弁当など、自炊以外の食事は週に何回くらいですか?", "multi": false, "opts": ["0〜2回", "3〜5回", "6〜10回", "11回以上(ほとんど自炊しない)"]}, {"n": 17, "sec": "食事", "q": "よく食べる主食はどれですか?(いくつでも)", "multi": true, "opts": ["ごはん", "パン", "麺類(ラーメン・パスタ・ソーキそばなど)", "主食はあまり食べない"]}, {"n": 18, "sec": "お通じ・入浴", "q": "お通じの回数は?", "multi": false, "opts": ["1日2回以上", "1日1回", "2日に1回", "3日に1回", "4日以上あくことがある"]}, {"n": 19, "sec": "お通じ・入浴", "q": "湯船につかるのは、週に何日くらいですか?", "multi": false, "opts": ["毎日", "週4〜6日", "週1〜3日", "ほとんどシャワーだけ"]}, {"n": 20, "sec": "お通じ・入浴", "q": "湯船につかる日は、何分くらいつかりますか?", "multi": false, "opts": ["5分未満", "5〜10分", "10〜20分", "20分以上", "湯船にはつからない"]}, {"n": 21, "sec": "お通じ・入浴", "q": "お風呂から上がって布団に入るまでは?", "multi": false, "opts": ["1〜2時間後", "30分〜1時間後", "30分以内", "2時間以上あと", "お風呂は朝に入る"]}, {"n": 22, "sec": "運動・姿勢・スマホ", "q": "1日の歩数は、だいたいどのくらいですか?(スマホのヘルスケアアプリで確認できます)", "multi": false, "opts": ["3,000歩未満", "3,000〜5,000歩", "5,000〜8,000歩", "8,000〜10,000歩", "10,000歩以上", "わからない"]}, {"n": 23, "sec": "運動・姿勢・スマホ", "q": "汗ばむくらいの運動(ウォーキング・ヨガ・筋トレなど)をするのは?", "multi": false, "opts": ["週3日以上", "週1〜2日", "月に数回", "ほとんどしない"]}, {"n": 24, "sec": "運動・姿勢・スマホ", "q": "座っている時間(仕事・運転・くつろぎを含む)は1日合計で?", "multi": false, "opts": ["4時間未満", "4〜6時間", "6〜8時間", "8〜10時間", "10時間以上"]}, {"n": 25, "sec": "運動・姿勢・スマホ", "q": "仕事中の主な姿勢は?", "multi": false, "opts": ["座り仕事が中心(デスクワーク・運転など)", "立ち仕事が中心(接客・調理など)", "前かがみの姿勢が多い(施術・介護・保育など)", "体をよく動かす", "家事・育児が中心"]}, {"n": 26, "sec": "運動・姿勢・スマホ", "q": "仕事以外でスマホを見る時間は、1日合計で?(スクリーンタイムで確認できます)", "multi": false, "opts": ["1時間未満", "1〜2時間", "2〜4時間", "4〜6時間", "6時間以上"]}, {"n": 27, "sec": "こころ・休息・リズム", "q": "自分のためだけに使える時間(家事・仕事・育児以外)は、1日どのくらいありますか?", "multi": false, "opts": ["1時間以上", "30分〜1時間", "15〜30分", "15分未満", "ほとんどない"]}, {"n": 28, "sec": "こころ・休息・リズム", "q": "外に出てお日さまの光を浴びる時間は、1日どのくらいですか?", "multi": false, "opts": ["1時間以上", "30分〜1時間", "10〜30分", "10分未満(移動はほぼ車・屋内中心)"]}, {"n": 29, "sec": "こころ・休息・リズム", "q": "冷房の効いた室内で過ごす時間は、1日どのくらいですか?", "multi": false, "opts": ["ほとんどない", "3時間未満", "3〜6時間", "6〜10時間", "10時間以上"]}, {"n": 30, "sec": "こころ・休息・リズム", "q": "休日をとれているのは?", "multi": false, "opts": ["週2日以上", "週1日", "月に2〜3日", "ほとんどない(休日も家事・用事で休めないを含む)"]}, {"n": 31, "sec": "こころ・休息・リズム", "q": "この1ヶ月の忙しさ・気持ちの余裕を、数字で表すと?", "multi": false, "opts": ["1:ゆとりがある", "2:まあまあ余裕がある", "3:ふつう", "4:忙しくて余裕が少ない", "5:いっぱいいっぱい"]}, {"n": 32, "sec": "こころ・休息・リズム", "q": "生理の周期は?(任意)", "multi": false, "opts": ["25〜38日でだいたい安定している", "月によってバラバラ", "24日以内でくることが多い", "39日以上あくことが多い", "妊娠中・産後・閉経などで生理がない", "答えたくない"]}];
+const FREE=[["続けているケア", "暮らしの中で、自分なりに続けているケアや習慣はありますか?"], ["合った・合わなかったケア", "これまで試して「合った」「合わなかった」と感じたケアや健康法を教えてください。"], ["なりたい姿", "「こういう暮らし・からだになれたらうれしい」という姿を教えてください。"]];
+const NAY=[["不眠", "🌙"], ["慢性疲労", "🔋"], ["眼精疲労", "👀"], ["頭痛", "🤕"], ["首肩の凝り", "💆"], ["背中の張り・凝り", "🧍"], ["腰痛", "🦴"], ["お腹の張り", "🎈"], ["むくみ", "💧"], ["猫背", "🐢"], ["更年期", "🌷"], ["生理痛・PMS", "🌸"], ["生理不順", "🌙"], ["高血圧", "🩺"], ["気持ちの揺らぎ", "🫧"], ["太りやすい・痩せない", "⚖️"], ["冷え性", "❄️"], ["便秘", "🍠"], ["肌荒れ・乾燥", "✨"], ["胃腸の疲れ・食欲不振", "🍚"], ["めまい・耳鳴り", "🌀"], ["寝起きのだるさ", "🌅"]];
+const SINCE=["最近(1ヶ月以内)", "半年くらい前から", "1年以上前から", "何年も前から"];
+const TIMING=["朝", "夕方", "夜", "生理前", "季節の変わり目", "疲れたとき"];
+const RELIEF=["温めると楽になる", "体を動かすと楽になる", "休むと楽になる", "食べると楽になる", "お通じや汗が出ると楽になる", "特に変わらない"];
+const NAYQ={"9": {"tq": "どんなときに気になりますか?(いくつでも)", "tim": ["デスクワーク中", "スマホを見ているとき", "疲れたとき", "夕方", "気分が落ちているとき", "写真や鏡を見たとき"]}, "12": {"tq": "どんなときに乱れやすいですか?(いくつでも)", "tim": ["忙しいとき", "ストレスが多いとき", "睡眠不足が続いたとき", "冷えたとき", "季節の変わり目", "体重が大きく変わったとき"], "rq": "どうすると整いやすいと感じますか?(いくつでも)", "rel": ["体を温めると", "体を動かすと", "しっかり休むと", "食事を整えると", "お通じがよいと", "特に変わらない"]}, "15": {"tq": "どんなときに体重が増えやすいですか?(いくつでも)", "tim": ["ストレスがたまったとき", "食事が不規則なとき", "運動量が減ったとき", "睡眠不足が続いたとき", "生理前", "寒い季節"], "rq": "どうすると体重が落ち着きやすいですか?(いくつでも)", "rel": ["体を温めると", "体を動かすと", "よく眠れると", "食事を整えると", "お通じがよいと", "特に変わらない"]}};
+const KN=["寒がり", "暑がり", "どちらも", "どちらでもない"];
+
+const ITEMS=[
+"胸やおなかが張って苦しいことが多い","イライラしやすく怒りっぽい","寝つきが悪い・眠りが浅い","黄色い粘りのある痰や鼻水がよく出る",
+"尿がよく濃い黄色になる","肩がこりやすい","唇や歯ぐきの色が紫っぽい","頭が重く感じられることが多い",
+"雨の日や湿度の高い日は体調が悪くなりがち","皮膚が乾燥してカサカサしている","舌の縁がギザギザしている(歯のあと)","舌の苔がべったりと厚くついている",
+"舌の裏の静脈が太くふくらんで見える","食が細いほうだ","下痢や軟便になることがよくある","腰やひざに疲れや力の抜ける感じがある",
+"むくみを感じることが多い","髪の毛が抜けやすい","目が疲れやすい・乾きやすい","筋肉がピクピクしたり、つりやすい",
+"体温は高くないのに、体が熱っぽく感じる","疲れた時や夜に、手のひらや足の裏がほてる"];
+// ===== 事前アンケート:回答の保存・コード化・入力画面(アプリと回答ページで共通) =====
+const A64='0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_';
+const CODE_LEN=2+8+3+1+12+1+4+32+1;
+function newAns(){return {name:'',birth:'',nay:[],main:0,det:{},kn:0,chk:new Array(22).fill(false),life:{},free:['','','']};}
+let ANS=newAns();
+const bitm=a=>(a||[]).reduce((v,i)=>v|(1<<i),0);
+const unbit=(v,n)=>{const r=[];for(let i=0;i<n;i++)if(v&(1<<i))r.push(i);return r;};
+function encodeAns(a){
+  let s='E1'+((a.birth||'').replace(/-/g,'')+'00000000').slice(0,8);
+  for(let i=0;i<3;i++)s+=A64[a.nay[i]!=null?a.nay[i]+1:0];
+  s+=A64[Math.min(a.main||0,2)];
+  for(let i=0;i<3;i++){const id=a.nay[i],d=(id!=null&&a.det[id])||{};
+    s+=A64[d.s==null?11:d.s]+A64[d.since||0]+A64[bitm(d.tim)]+A64[bitm(d.rel)];}
+  s+=A64[a.kn||0];
+  for(let k=0;k<4;k++){let v=0;for(let b=0;b<6;b++){const i=k*6+b;if(i<22&&a.chk[i])v|=1<<b;}s+=A64[v];}
+  LIFE.forEach(q=>{const v=a.life[q.n];s+=A64[q.multi?bitm(v):(v==null?0:v+1)];});
+  let sum=0;for(const ch of s)sum+=Math.max(0,A64.indexOf(ch));
+  return s+A64[sum%64];
+}
+function decodeAns(code){
+  code=(code||'').trim();
+  if(code.length!==CODE_LEN||!code.startsWith('E1'))return null;
+  let sum=0;for(const ch of code.slice(0,-1)){const v=A64.indexOf(ch);if(v<0)return null;sum+=v;}
+  if(A64[sum%64]!==code.slice(-1))return null;
+  const a=newAns();let p=2;const g=()=>A64.indexOf(code[p++]);
+  const b=code.slice(p,p+8);p+=8;
+  if(b!=='00000000')a.birth=`${b.slice(0,4)}-${b.slice(4,6)}-${b.slice(6,8)}`;
+  for(let i=0;i<3;i++){const v=g();if(v>0)a.nay.push(v-1);}
+  a.main=Math.min(g(),Math.max(0,a.nay.length-1));
+  for(let i=0;i<3;i++){const s=g(),since=g(),tim=g(),rel=g();const id=a.nay[i];
+    if(id!=null)a.det[id]={s:s===11?null:s,since,tim:unbit(tim,6),rel:unbit(rel,6)};}
+  a.kn=g();
+  for(let k=0;k<4;k++){const v=g();for(let b2=0;b2<6;b2++){const i=k*6+b2;if(i<22)a.chk[i]=!!(v&(1<<b2));}}
+  LIFE.forEach(q=>{const v=g();if(q.multi){if(v)a.life[q.n]=unbit(v,q.opts.length);}else if(v>0)a.life[q.n]=v-1;});
+  return a;
+}
+// LINEのメッセージ全体から読み込む
+function parseMessage(txt){
+  const m=(txt||'').match(/E1[0-9A-Za-z\-_]{60,}/);if(!m)return null;
+  const a=decodeAns(m[0]);if(!a)return null;
+  const nm=txt.match(/お名前[::]\s*(.+)/);if(nm)a.name=nm[1].trim();
+  FREE.forEach((f,i)=>{const re=new RegExp('Q'+(33+i)+'[^::\\n]*[::]\\s*([\\s\\S]*?)(?=\\nQ3[3-5]|\\n―|$)');const r=txt.match(re);if(r){const v=r[1].trim();a.free[i]=v==='なし'?'':v;}});
+  return a;
+}
+function buildMessage(a){
+  let t=`【La*Bell 事前アンケート】\nお名前:${a.name||''}\n回答コード:${encodeAns(a)}\n―――――\n`;
+  FREE.forEach((f,i)=>{t+=`Q${33+i} ${f[0]}:${(a.free[i]||'').trim()||'なし'}\n`;});
+  return t;
+}
+// ---- 入力画面のパーツ ----
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function rNay(){
+  return `<p class="qhint">最大3つまで選べます(${ANS.nay.length}/3)</p><div class="nays">${NAY.map((n,i)=>`<button type="button" class="nb ${ANS.nay.includes(i)?'on':''}" onclick="togNay(${i})"><span>${n[1]}</span>${n[0]}</button>`).join('')}</div>
+  <p class="qwarn" id="naywarn"></p>
+  ${ANS.nay.length>1?`<p class="ql">いちばん何とかしたいのは?</p><div class="opts">${ANS.nay.map((id,k)=>`<button type="button" class="ob ${ANS.main===k?'on':''}" onclick="setMain(${k})">${NAY[id][1]} ${NAY[id][0]}</button>`).join('')}</div>`:''}`;
+}
+function togNay(i){const k=ANS.nay.indexOf(i);
+  if(k>=0){ANS.nay.splice(k,1);if(ANS.main>=ANS.nay.length)ANS.main=0;}
+  else{if(ANS.nay.length>=3){const w=document.getElementById('naywarn');if(w)w.textContent='3つまでです。ほかを外してから選んでください🌿';return;}ANS.nay.push(i);if(!ANS.det[i])ANS.det[i]={s:null,since:0,tim:[],rel:[]};}
+  refresh();}
+function setMain(k){ANS.main=k;refresh();}
+const tOpt=id=>(NAYQ[id]&&NAYQ[id].tim)||TIMING,rOpt=id=>(NAYQ[id]&&NAYQ[id].rel)||RELIEF;
+function rDet(){
+  if(!ANS.nay.length)return '<p class="qhint">先に「お悩み」を選んでください。</p>';
+  return ANS.nay.map(id=>{const d=ANS.det[id]||(ANS.det[id]={s:null,since:0,tim:[],rel:[]});const n=NAY[id];
+   return `<div class="detc"><h4>${n[1]} ${n[0]}</h4>
+   <p class="ql">つらさは?(0=まったくない〜10=とてもつらい)</p><div class="scale">${[...Array(11)].map((_,v)=>`<button type="button" class="sb ${d.s===v?'on':''}" onclick="setDet(${id},'s',${v})">${v}</button>`).join('')}</div>
+   <p class="ql">いつごろから?</p><div class="opts">${SINCE.map((o,v)=>`<button type="button" class="ob ${d.since===v+1?'on':''}" onclick="setDet(${id},'since',${v+1})">${o}</button>`).join('')}</div>
+   <p class="ql">${(NAYQ[id]&&NAYQ[id].tq)||'どんなときに出やすいですか?(いくつでも)'}</p><div class="opts">${tOpt(id).map((o,v)=>`<button type="button" class="ob ${d.tim.includes(v)?'on':''}" onclick="togDet(${id},'tim',${v})">${o}</button>`).join('')}</div>
+   <p class="ql">${(NAYQ[id]&&NAYQ[id].rq)||'どうすると少し楽になりますか?(いくつでも)'}</p><div class="opts">${rOpt(id).map((o,v)=>`<button type="button" class="ob ${d.rel.includes(v)?'on':''}" onclick="togDet(${id},'rel',${v})">${o}</button>`).join('')}</div></div>`}).join('');
+}
+function setDet(id,k,v){ANS.det[id][k]=v;refresh();}
+function togDet(id,k,v){let a=ANS.det[id][k];const i=a.indexOf(v);if(i>=0)a.splice(i,1);else{if(k==='rel'){if(v===5)a.length=0;else{const j=a.indexOf(5);if(j>=0)a.splice(j,1);}}a.push(v);}refresh();}
+function rKN(){return `<p class="ql">あなたは寒がり?暑がり?</p><div class="opts">${KN.map((o,v)=>`<button type="button" class="ob ${ANS.kn===v+1?'on':''}" onclick="ANS.kn=${v+1};refresh()">${o}</button>`).join('')}</div>`;}
+function lifeSecs(){return [...new Set(LIFE.map(q=>q.sec))];}
+function rLife(sec){
+  return LIFE.filter(q=>q.sec===sec).map(q=>{const v=ANS.life[q.n];
+   return `<div class="lq"><p class="ql"><b>Q${q.n}.</b> ${esc(q.q)}</p><div class="lopts">${q.opts.map((o,i)=>{const on=q.multi?(v||[]).includes(i):v===i;
+    return `<button type="button" class="lb ${on?'on':''}" onclick="setLife(${q.n},${i})"><i></i>${esc(o)}</button>`}).join('')}</div></div>`}).join('');
+}
+function setLife(n,i){const q=LIFE.find(x=>x.n===n);
+  if(q.multi){const a=ANS.life[n]||(ANS.life[n]=[]);const k=a.indexOf(i);if(k>=0)a.splice(k,1);else a.push(i);}
+  else ANS.life[n]=ANS.life[n]===i?undefined:i;
+  refresh();}
+function rFree(){return FREE.map((f,i)=>`<div class="lq"><p class="ql"><b>Q${33+i}.</b> ${f[1]} <span class="qhint">(任意)</span></p><textarea class="ft" rows="3" oninput="ANS.free[${i}]=this.value;window.saveAns&&saveAns()">${esc(ANS.free[i]||'')}</textarea></div>`).join('');}
+
+const KEY='labell_form_v1';
+function saveAns(){try{localStorage.setItem(KEY,JSON.stringify({a:ANS,st:ST}))}catch(e){}}
+let ST=0;
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.a){ANS=Object.assign(newAns(),s.a);ST=s.st||0;}}catch(e){}
+const SECS=lifeSecs();
+const STEPS=[
+ {t:'はじめに',r:()=>`<div class="card"><h2>はじめに</h2><p class="lead">ご来店前に、今のからだと暮らしのことを教えてください。正解・不正解はありません。ここ1ヶ月くらいの、いちばん近いものを選んでください。<br>所要時間は約10〜15分。途中で閉じても、このスマホなら続きから再開できます🌿</p>
+  <label>お名前</label><input id="fname" value="${esc(ANS.name)}" oninput="ANS.name=this.value;saveAns()" placeholder="例:山田 花子">
+  <label>生年月日</label><input id="fbirth" type="date" value="${ANS.birth}" min="1900-01-01" max="2030-12-31" onchange="ANS.birth=this.value;saveAns()"><p class="err" id="err"></p></div>`,
+  ok:()=>{if(!ANS.name.trim())return 'お名前を入れてください';if(!ANS.birth)return '生年月日を入れてください';return '';}},
+ {t:'お悩み',r:()=>`<div class="card"><h2>いま気になるお悩み</h2><p class="lead">いちばん何とかしたいものを含めて、最大3つ選んでください。</p>${rNay()}<p class="err" id="err"></p></div>`,ok:()=>ANS.nay.length?'':'1つ以上選んでください'},
+ {t:'お悩みのくわしいこと',r:()=>`<div class="card"><h2>お悩みについて、もう少し</h2><p class="lead">選んだお悩みごとに教えてください。</p>${rDet()}<p class="err" id="err"></p></div>`,ok:()=>ANS.nay.every(id=>ANS.det[id]&&ANS.det[id].s!=null)?'':'つらさ(0〜10)を選んでください'},
+ {t:'からだのチェック',r:()=>`<div class="card"><h2>からだのチェック</h2><p class="lead">当てはまるものをタップしてください(いくつでも)。</p>${ITEMS.map((t,i)=>`<div class="chk-item ${ANS.chk[i]?'on':''}" onclick="ANS.chk[${i}]=!ANS.chk[${i}];refresh()"><span class="bx">${ANS.chk[i]?'✓':''}</span><span>${t}</span></div>`).join('')}${rKN()}</div>`,ok:()=>''},
+ ...SECS.map((s,i)=>({t:'暮らし '+(i+1)+'/'+SECS.length,r:()=>`<div class="card"><h2>${s}</h2>${rLife(s)}</div>`,ok:()=>''})),
+ {t:'よろしければ',r:()=>`<div class="card"><h2>よろしければ教えてください</h2>${rFree()}</div>`,ok:()=>''},
+ {t:'送信',r:()=>{const msg=buildMessage(ANS);const un=LIFE.filter(q=>!q.multi&&ANS.life[q.n]==null&&q.n!==32).length;
+  return `<div class="card"><h2>ありがとうございました🌸</h2><p class="lead">最後に、下のボタンからLa*Bell公式LINEに回答を送ってください。メッセージがすでに入った状態でLINEが開くので、そのまま送信するだけです。</p>
+  <div class="sum">お名前:${esc(ANS.name)}<br>お悩み:${ANS.nay.map(id=>NAY[id][0]).join('・')}<br>からだのチェック:${ANS.chk.filter(Boolean).length}項目${un?`<br><span style="color:#c0563f">未回答の質問が${un}問あります(もどって答えることもできます)</span>`:''}</div>
+  ${LINE_ID?`<a class="send line" href="https://line.me/R/oaMessage/${encodeURIComponent(LINE_ID)}/?${encodeURIComponent(msg)}">LINEで送る</a>`:''}
+  <button type="button" class="send copy" onclick="copyMsg()">📋 回答をコピーする</button><p class="note" id="cpmsg">${LINE_ID?'うまく開かないときは、コピーしてLINEのトークに貼りつけてください。':'コピーして、La*Bell公式LINEのトークに貼りつけて送ってください。'}</p></div>`},ok:()=>''},
+];
+function copyMsg(){const msg=buildMessage(ANS);const done=()=>{document.getElementById('cpmsg').textContent='コピーしました!LINEのトークに貼りつけて送ってください🌿'};
+  try{navigator.clipboard.writeText(msg).then(done,()=>fallbackCopy(msg,done));}catch(e){fallbackCopy(msg,done);}}
+function fallbackCopy(t,done){const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){}ta.remove();}
+function refresh(){draw(false);saveAns();}
+function draw(top){
+  const s=STEPS[ST];document.getElementById('step').innerHTML=s.r();
+  document.getElementById('pb').style.width=((ST+1)/STEPS.length*100)+'%';
+  document.getElementById('pt').textContent=s.t;document.getElementById('pn').textContent=(ST+1)+' / '+STEPS.length;
+  document.getElementById('bk').style.visibility=ST?'visible':'hidden';
+  document.getElementById('nx').style.display=ST===STEPS.length-1?'none':'';
+  if(top)window.scrollTo(0,0);
+}
+function move(d){
+  if(d>0){const e=STEPS[ST].ok();if(e){const el=document.getElementById('err');if(el)el.textContent=e;return;}}
+  ST=Math.max(0,Math.min(STEPS.length-1,ST+d));saveAns();draw(true);
+}
+draw(true);
+</script></body></html>
