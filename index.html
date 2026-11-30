@@ -199,7 +199,7 @@ details.acc>summary .sumsub,.sumsub{flex-basis:100%;font-size:12px;font-weight:4
  .in-title{font-size:22px;font-weight:700;letter-spacing:.04em;font-family:'Zen Maru Gothic',sans-serif}
  .in-info{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;border:2px solid #333;border-radius:4px;padding:6px 8px;margin-bottom:6px}
  .in-info div{border-bottom:1px solid #999;min-height:24px;font-size:11px}.in-info .w2{grid-column:span 1}.in-info span{display:block;font-size:8.5px;color:#777}.in-info b{font-size:13px}
- .in-cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+ .in-cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}.in-cols.one{display:block}.in-cols.one .in-q{display:grid;grid-template-columns:1fr 1fr;gap:6px;align-items:end}.in-cols.one .in-q>p{margin:0}
  .in-sh{font-weight:700;font-size:12px;margin:6px 0 3px}
  .in-q{margin:2px 0 4px}.in-q>p:first-child{font-size:10.5px}.in-a{padding-left:12px;font-size:10px}
  .in-ul{display:inline-block;min-width:60%;border-bottom:1px solid #666;height:15px;vertical-align:bottom}.in-ul.blk{display:block;width:92%;margin:3px 0 0 12px;height:16px}
@@ -208,11 +208,74 @@ details.acc>summary .sumsub,.sumsub{flex-basis:100%;font-size:12px;font-weight:4
  .in-cons{font-size:9px;line-height:1.45}.in-cons ol{margin:2px 0;padding-left:16px}.in-cons li{margin:1px 0}.in-note{font-size:8.5px;color:#666}
  .in-sign{display:grid;grid-template-columns:1fr 1.4fr;gap:6px 14px;margin-top:6px}.in-sign div{border-bottom:1px solid #333;min-height:26px;font-size:10.5px}.in-sign span{display:block;font-size:8.5px;color:#777}
 }
+.nays{display:grid;grid-template-columns:1fr 1fr;gap:6px}.nb{font:inherit;font-size:13.5px;font-weight:700;text-align:left;display:flex;align-items:center;gap:6px;padding:10px 10px;border-radius:14px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.nb span{font-size:17px}.nb.on{background:#e9f9ff;border-color:var(--blue-d)}
+.qhint{font-size:12px;color:var(--sub);margin:2px 0 6px}.qwarn{font-size:12px;color:#c0563f;min-height:16px;margin:4px 0}
+.ql{font-size:13.5px;margin:12px 0 6px;font-weight:700}
+.opts{display:flex;flex-wrap:wrap;gap:6px}.ob{font:inherit;font-size:13px;padding:7px 13px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;font-weight:500}.ob.on{background:var(--blue);border-color:var(--blue-d);color:#1e5a6b;font-weight:700}
+.scale{display:grid;grid-template-columns:repeat(11,1fr);gap:3px}.sb{font:inherit;font-size:13px;padding:8px 0;border-radius:8px;border:1.5px solid var(--line);background:#fff;cursor:pointer;color:var(--ink)}.sb.on{background:#f4b6a6;border-color:#e08a74;color:#fff;font-weight:700}
+.detc{background:#f8fcfd;border-radius:14px;padding:10px 12px;margin:10px 0}.detc h4{margin:0;font-size:15px}
+.lq{border-bottom:1px dashed var(--line);padding:6px 0 10px}.lopts{display:grid;gap:5px}
+.lb{font:inherit;font-size:13.5px;text-align:left;display:flex;gap:8px;align-items:center;padding:9px 12px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.lb i{flex:none;width:16px;height:16px;border-radius:50%;border:1.5px solid #b9d6de}.lb.on{background:#e9f9ff;border-color:var(--blue-d)}.lb.on i{background:var(--blue-d);border-color:var(--blue-d);box-shadow:inset 0 0 0 3px #fff}
+.ft{font:inherit;width:100%;border:1.5px solid var(--line);border-radius:12px;padding:8px;color:var(--ink)}
+.ansin textarea{font:inherit;font-size:12.5px;width:100%;border:1.5px solid var(--line);border-radius:12px;padding:8px;color:var(--ink)}
+.ansst{font-size:13px;margin:6px 0 0;min-height:18px}.ansst.ok{color:#2f8f5b}.ansst.ng{color:#c0563f}
+.ansrow{display:flex;gap:8px;margin-top:8px}.ansrow button{font:inherit;font-weight:700;border:none;border-radius:999px;padding:10px 16px;cursor:pointer}
+.ansrow .go{flex:1;background:var(--blue);color:#1e5a6b}.ansrow .clr{background:#fff;border:1.5px solid var(--line)!important;color:var(--sub)}
+details.man{margin-top:10px}details.man>summary{cursor:pointer;font-size:13px;color:var(--blue-d);font-weight:700}
+.mansec{border-top:1px dashed var(--line);margin-top:10px;padding-top:6px}.mansec>h4{margin:6px 0 2px;font-size:14px;color:var(--blue-d)}
+.lsum{display:flex;align-items:center;gap:14px;background:#f6fcfe;border-radius:14px;padding:10px 14px}
+.lsum div{font-size:13px;color:var(--sub)}.lsum div b{font-size:34px;color:var(--blue-d);font-weight:700;line-height:1}
+.lsum p{margin:0;font-size:14px}.lsum .jd{font-size:17px;color:var(--gold)}
+.axs{margin:10px 0}.axr{display:grid;grid-template-columns:118px 1fr 40px;align-items:center;gap:8px;margin:5px 0;font-size:14px;font-weight:700}
+.axr small{display:block;font-size:10.5px;color:var(--sub);font-weight:400}.axr i{height:10px;background:#eef4f6;border-radius:5px;overflow:hidden}
+.axr i b{display:block;height:100%;background:var(--blue-d);border-radius:5px}.axr.lo i b{background:#f3b49a}.axr em{font-style:normal;text-align:right;font-size:13px}
+ul.lowl{list-style:none;padding:0;margin:0}ul.lowl li{font-size:13.5px;padding:5px 0;border-bottom:1px dashed var(--line)}ul.lowl li:last-child{border:none}
+.tip{font-size:13px;color:#3c8a5e}.frq{font-size:13.5px;margin:4px 0}
+.nay h2{flex-wrap:wrap}.mainb{font-size:11px;background:var(--gold-l);color:#5a4500;border-radius:999px;padding:1px 9px;margin-left:4px}
+.chips{margin:-2px 0 4px}.chips .tagt{margin:0 4px 4px 0}
+.sv i{display:block;height:8px;background:#eef4f6;border-radius:4px;overflow:hidden;margin:2px 0 6px}.sv b{display:block;height:100%;background:linear-gradient(90deg,#f8d3c6,#e08a74)}
+.goal{display:grid;gap:6px}.goal>div{display:grid;grid-template-columns:62px 1fr;gap:8px;align-items:start}
+.goal .gp{background:var(--blue);color:#1e5a6b;font-weight:700;font-size:12.5px;border-radius:999px;text-align:center;padding:2px 0}.goal p{margin:0;font-size:13.5px}
+.ptx{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:7px 10px;margin:6px 0}.ptx b{font-size:14px}.ptx small{color:var(--sub)}.ptx em{font-style:normal;font-size:11.5px;color:#c0563f}.ptx p{margin:2px 0;font-size:13px}
+.ptxs{display:grid;gap:0 6px}@media(min-width:600px){.ptxs{grid-template-columns:1fr 1fr}}
+.ca{margin:6px 0 8px}.ca .c{margin:0;font-size:14px}.ca .a{margin:3px 0 0;font-size:13.5px;background:#f1fbf5;border-radius:10px;padding:5px 10px;color:#2f6e4a}
+.ca .a b{display:inline-block;font-size:11px;background:#8fd19e;color:#fff;border-radius:999px;padding:0 8px;margin-right:6px}
+.gp2{display:inline-block;font-size:11px;background:var(--blue);color:#1e5a6b;border-radius:999px;padding:0 9px;margin-right:6px;vertical-align:1px}
+.sogo p{font-size:14.5px;line-height:1.85}.letter{background:linear-gradient(180deg,#fffdf4,#fff);border:1.5px solid #f3e3a6}.letter p{font-size:14.5px;line-height:1.9}.letter .sig{text-align:right;color:var(--gold);font-size:13px}
+.mrs{display:grid;gap:4px;margin:8px 0}.mr{display:grid;grid-template-columns:52px 58px 1fr 92px;gap:8px;align-items:center;background:#f6fcfe;border-radius:10px;padding:6px 10px}
+.mr.tc{background:#f3eefb}.mm b{display:block;font-size:15px}.mm small,.mk small,.me small{display:block;font-size:10.5px;color:var(--sub)}
+.mk{font-size:15px;font-weight:700;color:#8a6d1e}.mt p{margin:0;font-size:13px}.mt .ms{font-size:12px;color:var(--sub)}
+.tcb{font-size:10.5px;background:#b9a2dd;color:#fff;border-radius:999px;padding:0 7px;margin-left:5px;font-weight:700}
+.me i{display:block;height:7px;background:#e6eef1;border-radius:4px;overflow:hidden}.me i b{display:block;height:100%;background:var(--gold-l)}
+@media(max-width:480px){.mr{grid-template-columns:44px 50px 1fr;}.me{grid-column:2/4}}
+.flag{font-size:12.5px;background:#fff3ee;border-radius:10px;padding:7px 10px;color:#9a4a32}
+@media print{
+ #ares *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .lsum{padding:5px 9px}.lsum div b{font-size:22px}.lsum p{font-size:11px}.lsum .jd{font-size:13px}
+ .axr{font-size:11px;grid-template-columns:104px 1fr 32px;margin:2px 0}.axr small{font-size:8.5px}.axr i{height:7px}
+ ul.lowl li{font-size:10px;padding:2px 0}.tip{font-size:9.5px}.frq{font-size:10px}
+ .goal{gap:3px}.goal>div{grid-template-columns:48px 1fr}.goal .gp{font-size:9.5px}.goal p{font-size:10px}
+ .ptx{padding:3px 7px;margin:3px 0}.ptx b{font-size:11px}.ptx p{font-size:9.5px}
+ .flag{font-size:9.5px;padding:4px 8px}.chips .tagt{font-size:9px}
+ #nayres .tsubo{display:grid;grid-template-columns:110px 1fr;gap:8px;align-items:center;padding:4px 6px;margin:4px 0}
+ #nayres .tsubo svg{max-width:110px!important}
+ .nay.main{break-inside:auto!important}
+ .ptxs{grid-template-columns:1fr 1fr!important}
+ body.ha #foot{display:none}
+ #gm *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .mrs{gap:2px;margin:4px 0}.mr{padding:2px 8px;grid-template-columns:44px 50px 1fr 90px;gap:6px}.mm b{font-size:11px}.mm small,.mk small,.me small{font-size:8px}.mk{font-size:11px}.mt p{font-size:10px}.mt .ms{font-size:9px}.tcb{font-size:8px}
+ body.ha:not(.pk) #g4,body.ha:not(.pk) #g5{display:none!important}
+ #g8,#g9{break-before:auto!important}
+ .ca{margin:3px 0 4px}.ca .c{font-size:10.5px!important}.ca .a{font-size:10px!important;padding:3px 8px;margin-top:1px!important}.ca .a b{font-size:8.5px}
+ .sogo p,.letter p{font-size:10.5px!important;line-height:1.65}.gp2{font-size:9px}
+ .ca,.letter{break-inside:avoid}
+}
 </style></head><body>
 <div id="lock" style="display:none">
 <div class="lockbox">
-<img class="logo-img" src="logo.png" alt="" onload="this.style.display='block';this.nextElementSibling.style.display='none'" onerror="this.remove()">
-<div class="logo">La<span>*</span>Bell</div>
+<img class="logo-img" src="logo.png" alt="La*Bell" style="display:block" onerror="this.style.display='none'">
 <p class="lsub">🌿 エレメントバランスケア</p>
 <p style="font-size:14px;margin:14px 0 6px">受講生専用ページです🌸<br>パスワードを入力してください</p>
 <input id="lockpw" type="password" placeholder="パスワード" autocomplete="current-password" onkeydown="if(event.key==='Enter')tryLogin()">
@@ -226,8 +289,7 @@ details.acc>summary .sumsub,.sumsub{flex-basis:100%;font-size:12px;font-weight:4
 <div class="wrap">
 <header>
 <!-- ロゴ:同じフォルダに logo.png を置くと自動で画像に切り替わります -->
-<img class="logo-img" src="logo.png" alt="La*Bell" onload="this.style.display='block';this.nextElementSibling.style.display='none'" onerror="this.remove()">
-<div class="logo">La<span>*</span>Bell</div>
+<img class="logo-img" src="logo.png" alt="La*Bell" style="display:block" onerror="this.style.display='none'">
 <p>🌿 エレメントバランスケア</p></header>
 <nav class="tabs no-print">
 <button type="button" data-p="check" onclick="go('check')">🌿<span>体質チェック</span></button>
@@ -237,6 +299,14 @@ details.acc>summary .sumsub,.sumsub{flex-basis:100%;font-size:12px;font-weight:4
 <button type="button" data-p="sejutsu" onclick="go('sejutsu')">🤲<span>施術</span></button>
 </nav>
 <section class="page" id="p-check">
+<div class="card no-print ansin">
+<h2>📩 事前アンケートを読み込む</h2>
+<p class="note">お客様からLINEで届いたメッセージを、まるごと貼りつけてください。お名前・生年月日・体のチェック・お悩み・生活習慣が自動で入ります。</p>
+<textarea id="ansin" rows="4" placeholder="【La*Bell 事前アンケート】&#10;お名前:…&#10;回答コード:E1…"></textarea>
+<div class="ansrow"><button type="button" class="go" onclick="loadAns()">読み込む 🌿</button><button type="button" class="clr" onclick="clearAns()">クリア</button></div>
+<p class="ansst" id="ansst"></p>
+<details class="man" id="mandet" ontoggle="if(this.open)refresh()"><summary>✍ アンケートをここで入力・修正する(サロンで聞きながら)</summary><div id="manual"></div></details>
+</div>
 <div class="card no-print">
 <h2>生年月日</h2>
 <label>お名前(任意・PDFに表示)</label><input id="name" placeholder="例:べる">
@@ -274,8 +344,15 @@ details.acc>summary .sumsub,.sumsub{flex-basis:100%;font-size:12px;font-weight:4
 <div class="pgrp" id="g5"><div class="card"><h2>なぜ今、このサインが出ているの? 🫧</h2><p class="note">生まれ持った体質(命式)と、今のからだ(チェック)をつなげて考えられる可能性です。</p><div id="bridge"></div></div>
 <div class="card"><h2>コンディションを整える3つのステップ 🌿</h2><div id="steps"></div></div></div>
 </div>
+<div class="pgrp" id="gm"><div class="card"><h2>🌙 これからの12ヶ月のリズム</h2><div id="mrhythm"></div></div></div>
 <div class="card soft"><div id="closing"></div>
 <p class="note">※ 生年月日から見た体質の「傾向」です。医療的な判断ではありません。気になる症状があるときは専門家にご相談ください。</p></div>
+<div id="ares">
+<div class="pgrp" id="g6"><div id="liferes"></div></div>
+<div class="pgrp" id="g7"><div id="nayres"></div></div>
+<div class="pgrp" id="g8"><div id="nayres2"></div></div>
+<div class="pgrp" id="g9"><div id="sogores"></div></div>
+</div>
 <div id="intake"></div>
 <div class="actions no-print"><button class="btn2" onclick="printMode('karte')">🗂 カルテPDF<br><small>サロン保管用</small></button><button class="btn2" onclick="printMode('client')">📄 結果PDF<br><small>お客様用</small></button></div>
 <div class="actions no-print" style="margin-top:8px"><button class="btn2" style="background:#fff;border:1.5px solid var(--line)" onclick="window.scrollTo(0,0)">もう一度</button></div>
@@ -286,7 +363,7 @@ details.acc>summary .sumsub,.sumsub{flex-basis:100%;font-size:12px;font-weight:4
 <section class="page" id="p-self"></section>
 <section class="page" id="p-sejutsu"></section>
 <p class="no-print" style="text-align:center;margin-top:24px"><button type="button" class="lgout" onclick="logout()" style="font:inherit;font-size:12px;background:none;border:1.5px solid var(--line);border-radius:999px;padding:5px 14px;color:var(--sub);cursor:pointer">🔒 ログアウト</button></p>
-<p class="note" style="text-align:center;margin-top:24px">© La*Bell Holistic Salon</p>
+<p class="note" id="foot" style="text-align:center;margin-top:24px">© La*Bell Holistic Salon</p>
 </div>
 <script>
 
@@ -504,11 +581,11 @@ const NIKKAN={
  care:['シャワーで済ませず、湯船につかる','早めに眠って、エネルギーを貯める','黒豆・ひじきなど、黒い食材を']},
 };
 const CHUSHIN={
-'貫索星':{key:'自分軸',text:'自分のペースを何より大切にする人。周りに流されず、守るべきものをしっかり守れます。ひとりの時間で回復するタイプなので、自分だけの時間を予定に入れてあげて。'},
+'貫索星':{key:'自分軸',text:'自分のペースを何より大切にする人。周りに流されず、守るべきものをしっかり守れます。ひとりの時間で回復するタイプなので、自分だけの時間を予定に入れてあげましょう。'},
 '石門星':{key:'つながり',text:'人の輪の中で力を発揮する人。誰とでも分けへだてなく付き合え、仲間をまとめる力があります。やわらかい外見の奥に、ゆずれない芯を持っています。'},
 '鳳閣星':{key:'たのしむ',text:'人生を味わい、楽しむ天才。おいしいもの、自然、ありのままの自分を大切にします。あなたが楽しんでいると、周りも自然とゆるんでいきます。'},
-'調舒星':{key:'感性',text:'鋭い感性と、自分だけの世界を持つ人。こだわりや美意識が強く、表現することで輝きます。感じすぎて疲れたら、ひとりで静かに過ごす時間を。'},
-'禄存星':{key:'愛',text:'人を喜ばせることが自分の喜びになる人。面倒見がよく、自然と人を惹きつける魅力があります。与えるのと同じくらい、受け取ることも大切に。'},
+'調舒星':{key:'感性',text:'鋭い感性と、自分だけの世界を持つ人。こだわりや美意識が強く、表現することで輝きます。感じすぎて疲れたら、ひとりで静かに過ごす時間をつくってみましょう。'},
+'禄存星':{key:'愛',text:'人を喜ばせることが自分の喜びになる人。面倒見がよく、自然と人を惹きつける魅力があります。与えるのと同じくらい、受け取ることも大切にしてみましょう。'},
 '司禄星':{key:'コツコツ',text:'日々の積み重ねを大切にする、堅実な人。家庭や身近な人を守る力があり、続けることで大きな実りを手にします。あなたの「いつも通り」が、誰かの安心です。'},
 '車騎星':{key:'行動',text:'思い立ったらすぐ動く、行動力の人。正直で働き者、スピード感があります。走り続けるタイプなので、休むことも「予定」に入れてあげて。'},
 '牽牛星':{key:'責任感',text:'きちんとしていて、期待に応えようとする誇り高い人。責任感が強く、信頼されます。「ちゃんとしなくていい場所」をひとつ持つと、ぐっと楽になります。'},
@@ -517,20 +594,20 @@ const CHUSHIN={
 };
 const GOGYO={
 '木':{organ:'肝・胆',theme:'めぐり・自律神経・目',color:'緑',
- many:'「伸びる力」が強く、向上心にあふれています。そのぶん張りつめやすいので、ゆるめる時間を意識して。',
- lack:'しなやかさや「伸びる力」を補うと◎。朝のストレッチ、緑の野菜、酸味のあるものを取り入れて。'},
+ many:'「伸びる力」が強く、向上心にあふれています。そのぶん張りつめやすいので、ゆるめる時間を意識してみましょう。',
+ lack:'しなやかさや「伸びる力」を補うと◎。朝のストレッチ、緑の野菜、酸味のあるものを取り入れてみましょう。'},
 '火':{organ:'心・小腸',theme:'血のめぐり・こころ・睡眠',color:'赤',
- many:'情熱と明るさにあふれています。熱がこもりやすいので、夜は静かにクールダウンを。',
- lack:'ぽかぽかした温かさや楽しさを補うと◎。日光浴、笑う時間、赤い食材を取り入れて。'},
+ many:'情熱と明るさにあふれています。熱がこもりやすいので、夜は静かにクールダウンしてみましょう。',
+ lack:'ぽかぽかした温かさや楽しさを補うと◎。日光浴、笑う時間、赤い食材を取り入れてみましょう。'},
 '土':{organ:'脾・胃',theme:'消化・水分代謝・安定',color:'黄',
- many:'安定感と包容力があります。ためこみやすいので、食べすぎや考えすぎに気をつけて。',
- lack:'どっしりした安定感を補うと◎。決まった時間の食事、温かい食べもの、よく噛むことを大切に。'},
+ many:'安定感と包容力があります。ためこみやすいので、食べすぎや考えすぎに気をつけましょう。',
+ lack:'どっしりした安定感を補うと◎。決まった時間の食事、温かい食べもの、よく噛むことを大切にしてみましょう。'},
 '金':{organ:'肺・大腸',theme:'呼吸・肌・手放す力',color:'白',
- many:'意志が強く、筋を通す人。乾燥しやすいので、肌とのどのうるおいを大切に。',
- lack:'「手放す力」を補うと◎。深い呼吸、不要なものの片づけ、白い食材を取り入れて。'},
+ many:'意志が強く、筋を通す人。乾燥しやすいので、肌とのどのうるおいを大切にしてみましょう。',
+ lack:'「手放す力」を補うと◎。深い呼吸、不要なものの片づけ、白い食材を取り入れてみましょう。'},
 '水':{organ:'腎・膀胱',theme:'冷え・エネルギーの貯え・知恵',color:'黒',
- many:'知恵と柔軟さがあります。冷えや考えすぎに気をつけて、体をあたためて。',
- lack:'エネルギーを「貯える力」を補うと◎。早寝、湯船、黒い食材(黒豆・ごま・海藻)を取り入れて。'},
+ many:'知恵と柔軟さがあります。冷えや考えすぎに気をつけて、体をあたためてあげましょう。',
+ lack:'エネルギーを「貯える力」を補うと◎。早寝、湯船、黒い食材(黒豆・ごま・海藻)を取り入れてみましょう。'},
 };
 const TCS={
 '子丑':'自分の力で道を切りひらく、パイオニアの人。年齢を重ねるほど実りが増えていきます。',
@@ -614,7 +691,7 @@ const CTRL_NOTE={
 const STAR_HABIT={
 '貫索星':['ひとりで抱え込みやすく、弱音を吐かずにがんばってしまう','「ひとりの時間」を予定に入れて、ちゃんと回復させる'],
 '石門星':['人に合わせて動くことが多く、気づかないうちに気疲れをためやすい','人と会った日は、ひとりでほっとする時間をセットに'],
-'鳳閣星':['楽しいことやおいしいものが好きで、食べすぎや夜ふかしになりやすい','楽しみは「昼」に。夜はゆるめる時間にする'],
+'鳳閣星':['楽しいことやおいしいものが好きで、食べすぎや夜ふかしになりやすい','楽しみは「昼」にしてみましょう。夜はゆるめる時間にする'],
 '調舒星':['感受性が強く、感じたことを内側にためこみやすい','書く・描く・歌うなど、感じたことを外に出す'],
 '禄存星':['人のために動きすぎて、自分のケアが後回しになりやすい','自分のためだけの時間を「予約」して守る'],
 '司禄星':['コツコツ型で、疲れや気持ちもいつの間にかためこみやすい','週に1回「何もしない日」で、たまったものをリセット'],
@@ -667,8 +744,8 @@ function kousatsu(o){ // o:{you,de,te,top,second,N,chest,gogyo,kyo,jit,img}
    step2,
    {t:`生まれ持った「${o.img}」の体質を味方に`,d:`${you}の中心「${de}」の力が戻ると、ほかのバランスも自然に整いやすくなります。`,list:[o.N.care[0],o.N.care[1],STAR_HABIT[o.chest][1]]},
   ];
-  const season=(de===te)?`<b>${T[te].season}</b>は、${you}の体質と今のサインが重なる季節。特に早めのケアを。`
-   :`<b>${T[te].season}</b>は今のサイン「${te}」が、<b>${T[de].season}</b>は生まれ持った「${de}」が揺れやすい季節。季節の変わり目は少しペースを落として。`;
+  const season=(de===te)?`<b>${T[te].season}</b>は、${you}の体質と今のサインが重なる季節。特に早めのケアを心がけてみましょう。`
+   :`<b>${T[te].season}</b>は今のサイン「${te}」が、<b>${T[de].season}</b>は生まれ持った「${de}」が揺れやすい季節。季節の変わり目は少しペースを落としてみましょう。`;
   const day=[['🌅 朝',T[te].act.split('、')[0]+'。白湯を一杯'],['🍚 食事',T[te].food+'を意識して'],['🌙 夜',T[te].night]];
   return {parts,advice,season,day};
 }
@@ -1218,6 +1295,16 @@ function pentaSVG(G){
  return `<svg viewBox="0 0 140 135" style="width:120px;display:block;margin:0 auto">${g}</svg>`;
 }
 const KARTE_BODY='data:image/png;base64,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';
+
+function karteNay(box){
+  if(!hasAns(ANS))return box('主訴・お悩み',4);
+  const order=[ANS.nay[ANS.main]].concat(ANS.nay.filter((x,i)=>i!==ANS.main)).filter(x=>x!=null);
+  const nays=order.map((id,i)=>{const d=ANS.det[id]||{};return `${i?'':'◎'}${NAY[id][0]}${d.s!=null?`(${d.s}/10`:'('}${d.since?'・'+SINCE[d.since-1]:''}${d.tim&&d.tim.length?'・'+d.tim.map(t=>TIMING[t]).join('/'):''})`}).join(' ');
+  const L=lifeScore(ANS);
+  const lf=L.answered?`暮らし ${L.s116!=null?L.s116+'/116「'+L.judge+'」':''} 回復力${L.pct('R')??'-'}%・巡り${L.pct('M')??'-'}%・排出${L.pct('E')??'-'}%`:'';
+  const ex=[ANS.kn&&ANS.kn<5?KN[ANS.kn-1]:'',ANS.life[32]!=null?'生理:'+LIFE.find(q=>q.n===32).opts[ANS.life[32]]:''].filter(Boolean).join('・');
+  return `<div class="kr-kb"><div class="kr-kt">主訴・お悩み<span>事前アンケートより</span></div><p class="kr-kn" style="font-weight:700;color:#333">${nays||'(お悩みの選択なし)'}</p><p class="kr-kn">${lf}${ex?' / '+ex:''}</p><div class="kr-kl"></div><div class="kr-kl"></div></div>`;
+}
 function buildKarte(){
  const L=window.LAST;if(!L)return;const{y,m,d,r,nm,N,j,G}=L;
  const lines=n=>'<div class="kr-kl"></div>'.repeat(n);
@@ -1246,7 +1333,7 @@ function buildKarte(){
  </div>
  <div class="kr-row2">
   <div class="kr-ksec"><div class="kr-ksh">🖊 こり・冷え・痛みの場所 <span>※セラピスト記入</span></div>${body}</div>
-  <div class="kr-col">${box('主訴・お悩み',4)}${box('施術内容・使ったツボ',4)}${box('施術中の反応・気づき',4,'こり・冷え・お腹・頭皮')}</div>
+  <div class="kr-col">${karteNay(box)}${box('施術内容・使ったツボ',4)}${box('施術中の反応・気づき',4,'こり・冷え・お腹・頭皮')}</div>
  </div>
  <div class="kr-kgrid">${box('ホームケア・次回のご提案',3)}${box('お客様の声・メモ',3)}</div>
  <div class="kr-kfoot"><div>次回予約:　　　月　　　日(　)　　：</div><div>セラピスト:__________</div></div>`;
@@ -1259,20 +1346,16 @@ function buildIntake(){
  $('intake').innerHTML=`<div class="in-h"><div class="in-title">Reading seat</div><div>記入日　　　年　　月　　日</div></div>
  <div class="in-info"><div><span>お名前</span><b>${nm||''}</b>　様</div><div><span>生年月日(西暦)</span>${y} / ${pad2(m)} / ${pad2(d)}　Age ${ageOf(y,m,d)}</div>
  <div class="w2"><span>ご住所</span></div><div><span>ご職業</span></div><div><span>メールアドレス(任意)</span></div></div>
- <div class="in-cols">
+ <div class="in-cols one">
   <div><div class="in-sh">【身体の状態を教えてください】</div>
    ${yn('3年以内に怪我や体調不良はありましたか?')}${yn('アレルギーはありますか?')}
    <div class="in-q"><p>・現在妊娠中またはその可能性</p><p class="in-a">No / Yes:<span class="in-ul">　周期(　　　カ月)</span></p></div>
    ${yn('高血圧や持病、通院中のお薬はありますか?')}
    <div class="in-q"><p>・お疲れ箇所に○をつけてください</p>${opts(['頭','首','肩','腕','背中','腰','脚','足裏','眼精疲労','内臓'])}</div></div>
-  <div><div class="in-sh">【食事について】</div>
-   <div class="in-q"><p>・朝食は食べますか?</p><p class="in-a">No / Yes:主に何を食べますか?</p><p class="in-ul blk"></p></div>
-   <div class="in-q"><p>・どんなメニューが多いですか?</p>${opts(['和食','洋食','中華','麺類','揚げ物','菜食'])}<p class="in-ul blk"></p></div>
-   <div class="in-q"><p>・1日の水分量(目安)</p>${opts(['〜500ml','〜1L','〜1.5L','2L以上'])}</div></div>
  </div>
  <div class="in-sh">【身体の気になることに○をつけてください】</div>
  <p class="in-opt wide">${['便秘','下痢','太ってきた','不眠症','抜け毛','花粉症・アレルギー','アトピー','風邪をひきやすい','頭痛','めまい','身体が硬い','疲れやすい','慢性疲労','集中力がない','性欲減退','イライラする','肩こり','肌荒れ・ニキビ','月経前症候群(PMS)・生理痛','むくみ','腰痛','冷え性','手足の痺れ','水虫・肌のカサカサ'].join('<i>/</i>')}</p>
- <div class="in-box"><div class="in-sh" style="margin:0">【お悩みや改善したいこと/なりたい理想はありますか?】</div></div>
+ <div class="in-box"><div class="in-sh" style="margin:0">【お悩みや改善したいこと/なりたい理想はありますか?】</div>${(ANS.free[2]||'').trim()?`<p style="font-size:10.5px;margin-top:3px">${esc(ANS.free[2].trim())}</p>`:''}</div>
  <div class="in-cons"><div class="in-sh" style="margin:0 0 2px">【同意書】</div>
  <p>私は、下記の内容を理解し、同意します。</p>
  <ol>
@@ -1295,6 +1378,392 @@ function printMode(mode){
  const done=()=>{document.title=old;document.body.classList.remove('pk');window.removeEventListener('afterprint',done);};
  window.addEventListener('afterprint',done);
  try{window.print()}catch(e){done()}
+}
+
+const LIFE=[{"n": 1, "sec": "睡眠", "q": "平日の睡眠時間は、平均してどのくらいですか?", "multi": false, "opts": ["5時間未満", "5〜6時間未満", "6〜7時間未満", "7〜8時間未満", "8時間以上"], "ax": "R", "k": "睡眠時間", "pts": [0, 1, 3, 4, 3], "tip": "今より15分早く布団に入る"}, {"n": 2, "sec": "睡眠", "q": "平日、布団に入るのは何時ごろですか?", "multi": false, "opts": ["22時より前", "22〜23時", "23〜24時", "0〜1時", "1時以降", "日によってバラバラ(夜勤・シフト勤務を含む)"], "ax": "R", "k": "布団に入る時間", "pts": [4, 4, 2, 1, 0, 0], "tip": "布団に入る時間を30分早めて、23時台を目指す"}, {"n": 3, "sec": "睡眠", "q": "平日と休日で、起きる時間はどのくらい違いますか?", "multi": false, "opts": ["ほぼ同じ(30分以内)", "1時間くらい", "2時間くらい", "3時間以上"], "ax": "R", "k": "平日と休日の起床差", "pts": [4, 3, 1, 0], "tip": "休日も、平日の+1時間以内に起きる"}, {"n": 4, "sec": "睡眠", "q": "寝る前にスマホやテレビを見るのは、布団に入る何分前までですか?", "multi": false, "opts": ["寝る1時間以上前にはやめている", "30分〜1時間前まで", "30分前くらいまで", "布団に入ってからも見ている"], "ax": "R", "k": "寝る前のスマホ・テレビ", "pts": [4, 3, 1, 0], "tip": "寝る30分前にスマホを置いて、照明を落とす"}, {"n": 5, "sec": "睡眠", "q": "昼寝や仮眠をとることはありますか?", "multi": false, "opts": ["ほとんどとらない", "20分以内をときどき", "20分以内をほぼ毎日", "30分以上寝てしまうことが多い"], "ax": "R", "k": "昼寝・仮眠", "pts": [4, 4, 3, 1], "tip": "昼寝は15〜20分までにする"}, {"n": 6, "sec": "水分・飲み物", "q": "水・白湯・ノンカフェインのお茶を、1日にどのくらい飲みますか?(コーヒー・緑茶・ジュース・お酒は除きます。コップ1杯=約200ml)", "multi": false, "opts": ["500ml未満(コップ2杯まで)", "500ml〜1L未満(コップ3〜4杯)", "1〜1.5L未満(コップ5〜7杯)", "1.5〜2L未満(コップ8〜9杯)", "2L以上"], "ax": "E", "k": "1日の水分量", "pts": [0, 1, 3, 4, 3], "tip": "朝の白湯1杯から、こまめに水分をとる"}, {"n": 7, "sec": "水分・飲み物", "q": "コーヒー・緑茶・紅茶・エナジードリンクなど、カフェイン入りの飲み物は1日何杯くらいですか?", "multi": false, "opts": ["ほとんど飲まない", "1杯", "2杯", "3杯", "4杯以上"], "ax": "E", "k": "カフェイン", "pts": [4, 4, 3, 1, 0], "tip": "カフェインは1日2杯まで、15時以降は控える"}, {"n": 8, "sec": "水分・飲み物", "q": "ふだん飲むものの温度は?", "multi": false, "opts": ["温かいものがほとんど", "常温がほとんど", "温かいものと冷たいものが半々", "冷たいもの(氷入り・冷蔵庫で冷やしたもの)がほとんど"], "ax": "M", "k": "飲みものの温度", "pts": [4, 3, 1, 0], "tip": "冷たい飲みものを、常温か温かいものに変える"}, {"n": 9, "sec": "水分・飲み物", "q": "お酒を飲む頻度は?", "multi": false, "opts": ["飲まない", "月に数回", "週1〜2日", "週3〜5日", "ほぼ毎日"], "ax": "E", "k": "お酒", "pts": [4, 3, 2, 1, 0], "tip": "お酒を飲まない日を、週に2日つくる"}, {"n": 10, "sec": "水分・飲み物", "q": "水分をとるタイミングで、あてはまるものはどれですか?", "multi": false, "opts": ["朝起きてすぐに1杯飲む習慣がある", "一日を通してこまめに飲んでいる", "のどが渇いてからまとめて飲む", "食事のとき以外はあまり飲まない"], "ax": "E", "k": "水分をとるタイミング", "pts": [4, 4, 1, 0], "tip": "起きてすぐの白湯1杯を習慣にする"}, {"n": 11, "sec": "食事", "q": "朝ごはんを食べるのは、週に何日くらいですか?", "multi": false, "opts": ["毎日", "週4〜6日", "週1〜3日", "ほとんど食べない(飲み物だけを含む)"], "ax": "E", "k": "朝ごはん", "pts": [4, 3, 1, 0], "tip": "朝に温かい汁物やおにぎりを1つ食べる"}, {"n": 12, "sec": "食事", "q": "夕食を食べ終えてから寝るまで、だいたい何時間ありますか?", "multi": false, "opts": ["4時間以上", "3〜4時間", "2〜3時間", "1〜2時間", "1時間未満"], "ax": "E", "k": "夕食から寝るまで", "pts": [4, 4, 2, 1, 0], "tip": "夕食を寝る3時間前までに済ませる(遅い日は軽めに)"}, {"n": 13, "sec": "食事", "q": "1回の食事にかける時間は?", "multi": false, "opts": ["20分以上", "10〜20分", "5〜10分", "5分未満"], "ax": "E", "k": "食事の時間", "pts": [4, 3, 1, 0], "tip": "ひと口30回噛んで、15分以上かけて食べる"}, {"n": 14, "sec": "食事", "q": "お菓子や甘い飲み物(ジュース・甘いカフェラテなど)をとるのは?", "multi": false, "opts": ["ほとんどとらない", "週1〜2回", "週3〜5回", "ほぼ毎日1回", "1日2回以上"], "ax": "E", "k": "甘いもの", "pts": [4, 3, 2, 1, 0], "tip": "甘いものは「ごほうびの日」を決めて楽しむ"}, {"n": 15, "sec": "食事", "q": "野菜や海藻、きのこを食べるのは?", "multi": false, "opts": ["毎食とる", "1日2食くらい", "1日1食くらい", "食べない日も多い"], "ax": "E", "k": "野菜・海藻・きのこ", "pts": [4, 3, 1, 0], "tip": "1日2食は、野菜・海藻・きのこを1品プラスする"}, {"n": 16, "sec": "食事", "q": "外食・コンビニ・お弁当など、自炊以外の食事は週に何回くらいですか?", "multi": false, "opts": ["0〜2回", "3〜5回", "6〜10回", "11回以上(ほとんど自炊しない)"], "ax": "E", "k": "外食・コンビニ", "pts": [4, 3, 1, 0], "tip": "外食の日は、汁物や野菜のおかずを1品足す"}, {"n": 17, "sec": "食事", "q": "よく食べる主食はどれですか?(いくつでも)", "multi": true, "opts": ["ごはん", "パン", "麺類(ラーメン・パスタ・ソーキそばなど)", "主食はあまり食べない"], "ax": "", "k": "主食", "pts": [null, null, null, null], "tip": ""}, {"n": 18, "sec": "お通じ・入浴", "q": "お通じの回数は?", "multi": false, "opts": ["1日2回以上", "1日1回", "2日に1回", "3日に1回", "4日以上あくことがある"], "ax": "E", "k": "お通じ", "pts": [4, 4, 2, 1, 0], "tip": "朝の白湯とおなかのマッサージで、出すリズムをつくる"}, {"n": 19, "sec": "お通じ・入浴", "q": "湯船につかるのは、週に何日くらいですか?", "multi": false, "opts": ["毎日", "週4〜6日", "週1〜3日", "ほとんどシャワーだけ"], "ax": "M", "k": "湯船の日数", "pts": [4, 3, 1, 0], "tip": "週3日、湯船の日をつくる"}, {"n": 20, "sec": "お通じ・入浴", "q": "湯船につかる日は、何分くらいつかりますか?", "multi": false, "opts": ["5分未満", "5〜10分", "10〜20分", "20分以上", "湯船にはつからない"], "ax": "M", "k": "湯船の時間", "pts": [1, 3, 4, 3, 0], "tip": "38〜40℃のお湯に10〜15分つかる"}, {"n": 21, "sec": "お通じ・入浴", "q": "お風呂から上がって布団に入るまでは?", "multi": false, "opts": ["1〜2時間後", "30分〜1時間後", "30分以内", "2時間以上あと", "お風呂は朝に入る"], "ax": "M", "k": "お風呂から寝るまで", "pts": [4, 3, 2, 2, 1], "tip": "お風呂は寝る1〜2時間前に入る"}, {"n": 22, "sec": "運動・姿勢・スマホ", "q": "1日の歩数は、だいたいどのくらいですか?(スマホのヘルスケアアプリで確認できます)", "multi": false, "opts": ["3,000歩未満", "3,000〜5,000歩", "5,000〜8,000歩", "8,000〜10,000歩", "10,000歩以上", "わからない"], "ax": "M", "k": "歩数", "pts": [0, 1, 2, 3, 4, 2], "tip": "今より1日1,000歩多く歩く"}, {"n": 23, "sec": "運動・姿勢・スマホ", "q": "汗ばむくらいの運動(ウォーキング・ヨガ・筋トレなど)をするのは?", "multi": false, "opts": ["週3日以上", "週1〜2日", "月に数回", "ほとんどしない"], "ax": "M", "k": "運動", "pts": [4, 3, 1, 0], "tip": "週1回、汗ばむくらいの運動をする"}, {"n": 24, "sec": "運動・姿勢・スマホ", "q": "座っている時間(仕事・運転・くつろぎを含む)は1日合計で?", "multi": false, "opts": ["4時間未満", "4〜6時間", "6〜8時間", "8〜10時間", "10時間以上"], "ax": "M", "k": "座っている時間", "pts": [4, 3, 2, 1, 0], "tip": "1時間に1回、立ち上がって伸びをする"}, {"n": 25, "sec": "運動・姿勢・スマホ", "q": "仕事中の主な姿勢は?", "multi": false, "opts": ["座り仕事が中心(デスクワーク・運転など)", "立ち仕事が中心(接客・調理など)", "前かがみの姿勢が多い(施術・介護・保育など)", "体をよく動かす", "家事・育児が中心"], "ax": "", "k": "仕事中の姿勢", "pts": [null, null, null, null, null], "tip": ""}, {"n": 26, "sec": "運動・姿勢・スマホ", "q": "仕事以外でスマホを見る時間は、1日合計で?(スクリーンタイムで確認できます)", "multi": false, "opts": ["1時間未満", "1〜2時間", "2〜4時間", "4〜6時間", "6時間以上"], "ax": "M", "k": "スマホ時間", "pts": [4, 3, 2, 1, 0], "tip": "スマホ時間を1日30分減らす"}, {"n": 27, "sec": "こころ・休息・リズム", "q": "自分のためだけに使える時間(家事・仕事・育児以外)は、1日どのくらいありますか?", "multi": false, "opts": ["1時間以上", "30分〜1時間", "15〜30分", "15分未満", "ほとんどない"], "ax": "R", "k": "自分のための時間", "pts": [4, 3, 2, 1, 0], "tip": "1日15分、自分だけの時間を「予約」する"}, {"n": 28, "sec": "こころ・休息・リズム", "q": "外に出てお日さまの光を浴びる時間は、1日どのくらいですか?", "multi": false, "opts": ["1時間以上", "30分〜1時間", "10〜30分", "10分未満(移動はほぼ車・屋内中心)"], "ax": "M", "k": "日光を浴びる時間", "pts": [4, 3, 1, 0], "tip": "朝のうちに10分、外の光を浴びる"}, {"n": 29, "sec": "こころ・休息・リズム", "q": "冷房の効いた室内で過ごす時間は、1日どのくらいですか?", "multi": false, "opts": ["ほとんどない", "3時間未満", "3〜6時間", "6〜10時間", "10時間以上"], "ax": "M", "k": "冷房の部屋で過ごす時間", "pts": [4, 3, 2, 1, 0], "tip": "冷房の部屋では、首・お腹・足首を冷やさない"}, {"n": 30, "sec": "こころ・休息・リズム", "q": "休日をとれているのは?", "multi": false, "opts": ["週2日以上", "週1日", "月に2〜3日", "ほとんどない(休日も家事・用事で休めないを含む)"], "ax": "R", "k": "休日", "pts": [4, 3, 1, 0], "tip": "月に1日、「何もしない日」をつくる"}, {"n": 31, "sec": "こころ・休息・リズム", "q": "この1ヶ月の忙しさ・気持ちの余裕を、数字で表すと?", "multi": false, "opts": ["1:ゆとりがある", "2:まあまあ余裕がある", "3:ふつう", "4:忙しくて余裕が少ない", "5:いっぱいいっぱい"], "ax": "R", "k": "気持ちの余裕", "pts": [4, 3, 2, 1, 0], "tip": "予定をひとつ減らして、余白をつくる"}, {"n": 32, "sec": "こころ・休息・リズム", "q": "生理の周期は?(任意)", "multi": false, "opts": ["25〜38日でだいたい安定している", "月によってバラバラ", "24日以内でくることが多い", "39日以上あくことが多い", "妊娠中・産後・閉経などで生理がない", "答えたくない"], "ax": "", "k": "生理の周期", "pts": [null, null, null, null, null, null], "tip": ""}];
+const FREE=[["続けているケア", "暮らしの中で、自分なりに続けているケアや習慣はありますか?"], ["合った・合わなかったケア", "これまで試して「合った」「合わなかった」と感じたケアや健康法を教えてください。"], ["なりたい姿", "「こういう暮らし・からだになれたらうれしい」という姿を教えてください。"]];
+const NAY=[["不眠", "🌙"], ["慢性疲労", "🔋"], ["眼精疲労", "👀"], ["頭痛", "🤕"], ["首肩の凝り", "💆"], ["背中の張り・凝り", "🧍"], ["腰痛", "🦴"], ["お腹の張り", "🎈"], ["むくみ", "💧"], ["猫背", "🐢"], ["更年期", "🌷"], ["生理痛・PMS", "🌸"], ["生理不順", "🌙"], ["高血圧", "🩺"], ["気持ちの揺らぎ", "🫧"], ["太りやすい・痩せない", "⚖️"], ["冷え性", "❄️"], ["便秘", "🍠"], ["肌荒れ・乾燥", "✨"], ["胃腸の疲れ・食欲不振", "🍚"], ["めまい・耳鳴り", "🌀"], ["寝起きのだるさ", "🌅"]];
+const SINCE=["最近(1ヶ月以内)", "半年くらい前から", "1年以上前から", "何年も前から"];
+const TIMING=["朝", "夕方", "夜", "生理前", "季節の変わり目", "疲れたとき"];
+const RELIEF=["温めると楽になる", "体を動かすと楽になる", "休むと楽になる", "食べると楽になる", "お通じや汗が出ると楽になる", "特に変わらない"];
+const NAYQ={"9": {"tq": "どんなときに気になりますか?(いくつでも)", "tim": ["デスクワーク中", "スマホを見ているとき", "疲れたとき", "夕方", "気分が落ちているとき", "写真や鏡を見たとき"]}, "12": {"tq": "どんなときに乱れやすいですか?(いくつでも)", "tim": ["忙しいとき", "ストレスが多いとき", "睡眠不足が続いたとき", "冷えたとき", "季節の変わり目", "体重が大きく変わったとき"], "rq": "どうすると整いやすいと感じますか?(いくつでも)", "rel": ["体を温めると", "体を動かすと", "しっかり休むと", "食事を整えると", "お通じがよいと", "特に変わらない"]}, "15": {"tq": "どんなときに体重が増えやすいですか?(いくつでも)", "tim": ["ストレスがたまったとき", "食事が不規則なとき", "運動量が減ったとき", "睡眠不足が続いたとき", "生理前", "寒い季節"], "rq": "どうすると体重が落ち着きやすいですか?(いくつでも)", "rel": ["体を温めると", "体を動かすと", "よく眠れると", "食事を整えると", "お通じがよいと", "特に変わらない"]}};
+const KN=["寒がり", "暑がり", "どちらも", "どちらでもない"];
+
+// ===== 事前アンケート:回答の保存・コード化・入力画面(アプリと回答ページで共通) =====
+const A64='0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_';
+const CODE_LEN=2+8+3+1+12+1+4+32+1;
+function newAns(){return {name:'',birth:'',nay:[],main:0,det:{},kn:0,chk:new Array(22).fill(false),life:{},free:['','','']};}
+let ANS=newAns();
+const bitm=a=>(a||[]).reduce((v,i)=>v|(1<<i),0);
+const unbit=(v,n)=>{const r=[];for(let i=0;i<n;i++)if(v&(1<<i))r.push(i);return r;};
+function encodeAns(a){
+  let s='E1'+((a.birth||'').replace(/-/g,'')+'00000000').slice(0,8);
+  for(let i=0;i<3;i++)s+=A64[a.nay[i]!=null?a.nay[i]+1:0];
+  s+=A64[Math.min(a.main||0,2)];
+  for(let i=0;i<3;i++){const id=a.nay[i],d=(id!=null&&a.det[id])||{};
+    s+=A64[d.s==null?11:d.s]+A64[d.since||0]+A64[bitm(d.tim)]+A64[bitm(d.rel)];}
+  s+=A64[a.kn||0];
+  for(let k=0;k<4;k++){let v=0;for(let b=0;b<6;b++){const i=k*6+b;if(i<22&&a.chk[i])v|=1<<b;}s+=A64[v];}
+  LIFE.forEach(q=>{const v=a.life[q.n];s+=A64[q.multi?bitm(v):(v==null?0:v+1)];});
+  let sum=0;for(const ch of s)sum+=Math.max(0,A64.indexOf(ch));
+  return s+A64[sum%64];
+}
+function decodeAns(code){
+  code=(code||'').trim();
+  if(code.length!==CODE_LEN||!code.startsWith('E1'))return null;
+  let sum=0;for(const ch of code.slice(0,-1)){const v=A64.indexOf(ch);if(v<0)return null;sum+=v;}
+  if(A64[sum%64]!==code.slice(-1))return null;
+  const a=newAns();let p=2;const g=()=>A64.indexOf(code[p++]);
+  const b=code.slice(p,p+8);p+=8;
+  if(b!=='00000000')a.birth=`${b.slice(0,4)}-${b.slice(4,6)}-${b.slice(6,8)}`;
+  for(let i=0;i<3;i++){const v=g();if(v>0)a.nay.push(v-1);}
+  a.main=Math.min(g(),Math.max(0,a.nay.length-1));
+  for(let i=0;i<3;i++){const s=g(),since=g(),tim=g(),rel=g();const id=a.nay[i];
+    if(id!=null)a.det[id]={s:s===11?null:s,since,tim:unbit(tim,6),rel:unbit(rel,6)};}
+  a.kn=g();
+  for(let k=0;k<4;k++){const v=g();for(let b2=0;b2<6;b2++){const i=k*6+b2;if(i<22)a.chk[i]=!!(v&(1<<b2));}}
+  LIFE.forEach(q=>{const v=g();if(q.multi){if(v)a.life[q.n]=unbit(v,q.opts.length);}else if(v>0)a.life[q.n]=v-1;});
+  return a;
+}
+// LINEのメッセージ全体から読み込む
+function parseMessage(txt){
+  const m=(txt||'').match(/E1[0-9A-Za-z\-_]{60,}/);if(!m)return null;
+  const a=decodeAns(m[0]);if(!a)return null;
+  const nm=txt.match(/お名前[::]\s*(.+)/);if(nm)a.name=nm[1].trim();
+  FREE.forEach((f,i)=>{const re=new RegExp('Q'+(33+i)+'[^::\\n]*[::]\\s*([\\s\\S]*?)(?=\\nQ3[3-5]|\\n―|$)');const r=txt.match(re);if(r){const v=r[1].trim();a.free[i]=v==='なし'?'':v;}});
+  return a;
+}
+function buildMessage(a){
+  let t=`【La*Bell 事前アンケート】\nお名前:${a.name||''}\n回答コード:${encodeAns(a)}\n―――――\n`;
+  FREE.forEach((f,i)=>{t+=`Q${33+i} ${f[0]}:${(a.free[i]||'').trim()||'なし'}\n`;});
+  return t;
+}
+// ---- 入力画面のパーツ ----
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function rNay(){
+  return `<p class="qhint">最大3つまで選べます(${ANS.nay.length}/3)</p><div class="nays">${NAY.map((n,i)=>`<button type="button" class="nb ${ANS.nay.includes(i)?'on':''}" onclick="togNay(${i})"><span>${n[1]}</span>${n[0]}</button>`).join('')}</div>
+  <p class="qwarn" id="naywarn"></p>
+  ${ANS.nay.length>1?`<p class="ql">いちばん何とかしたいのは?</p><div class="opts">${ANS.nay.map((id,k)=>`<button type="button" class="ob ${ANS.main===k?'on':''}" onclick="setMain(${k})">${NAY[id][1]} ${NAY[id][0]}</button>`).join('')}</div>`:''}`;
+}
+function togNay(i){const k=ANS.nay.indexOf(i);
+  if(k>=0){ANS.nay.splice(k,1);if(ANS.main>=ANS.nay.length)ANS.main=0;}
+  else{if(ANS.nay.length>=3){const w=document.getElementById('naywarn');if(w)w.textContent='3つまでです。ほかを外してから選んでください🌿';return;}ANS.nay.push(i);if(!ANS.det[i])ANS.det[i]={s:null,since:0,tim:[],rel:[]};}
+  refresh();}
+function setMain(k){ANS.main=k;refresh();}
+const tOpt=id=>(NAYQ[id]&&NAYQ[id].tim)||TIMING,rOpt=id=>(NAYQ[id]&&NAYQ[id].rel)||RELIEF;
+function rDet(){
+  if(!ANS.nay.length)return '<p class="qhint">先に「お悩み」を選んでください。</p>';
+  return ANS.nay.map(id=>{const d=ANS.det[id]||(ANS.det[id]={s:null,since:0,tim:[],rel:[]});const n=NAY[id];
+   return `<div class="detc"><h4>${n[1]} ${n[0]}</h4>
+   <p class="ql">つらさは?(0=まったくない〜10=とてもつらい)</p><div class="scale">${[...Array(11)].map((_,v)=>`<button type="button" class="sb ${d.s===v?'on':''}" onclick="setDet(${id},'s',${v})">${v}</button>`).join('')}</div>
+   <p class="ql">いつごろから?</p><div class="opts">${SINCE.map((o,v)=>`<button type="button" class="ob ${d.since===v+1?'on':''}" onclick="setDet(${id},'since',${v+1})">${o}</button>`).join('')}</div>
+   <p class="ql">${(NAYQ[id]&&NAYQ[id].tq)||'どんなときに出やすいですか?(いくつでも)'}</p><div class="opts">${tOpt(id).map((o,v)=>`<button type="button" class="ob ${d.tim.includes(v)?'on':''}" onclick="togDet(${id},'tim',${v})">${o}</button>`).join('')}</div>
+   <p class="ql">${(NAYQ[id]&&NAYQ[id].rq)||'どうすると少し楽になりますか?(いくつでも)'}</p><div class="opts">${rOpt(id).map((o,v)=>`<button type="button" class="ob ${d.rel.includes(v)?'on':''}" onclick="togDet(${id},'rel',${v})">${o}</button>`).join('')}</div></div>`}).join('');
+}
+function setDet(id,k,v){ANS.det[id][k]=v;refresh();}
+function togDet(id,k,v){let a=ANS.det[id][k];const i=a.indexOf(v);if(i>=0)a.splice(i,1);else{if(k==='rel'){if(v===5)a.length=0;else{const j=a.indexOf(5);if(j>=0)a.splice(j,1);}}a.push(v);}refresh();}
+function rKN(){return `<p class="ql">あなたは寒がり?暑がり?</p><div class="opts">${KN.map((o,v)=>`<button type="button" class="ob ${ANS.kn===v+1?'on':''}" onclick="ANS.kn=${v+1};refresh()">${o}</button>`).join('')}</div>`;}
+function lifeSecs(){return [...new Set(LIFE.map(q=>q.sec))];}
+function rLife(sec){
+  return LIFE.filter(q=>q.sec===sec).map(q=>{const v=ANS.life[q.n];
+   return `<div class="lq"><p class="ql"><b>Q${q.n}.</b> ${esc(q.q)}</p><div class="lopts">${q.opts.map((o,i)=>{const on=q.multi?(v||[]).includes(i):v===i;
+    return `<button type="button" class="lb ${on?'on':''}" onclick="setLife(${q.n},${i})"><i></i>${esc(o)}</button>`}).join('')}</div></div>`}).join('');
+}
+function setLife(n,i){const q=LIFE.find(x=>x.n===n);
+  if(q.multi){const a=ANS.life[n]||(ANS.life[n]=[]);const k=a.indexOf(i);if(k>=0)a.splice(k,1);else a.push(i);}
+  else ANS.life[n]=ANS.life[n]===i?undefined:i;
+  refresh();}
+function rFree(){return FREE.map((f,i)=>`<div class="lq"><p class="ql"><b>Q${33+i}.</b> ${f[1]} <span class="qhint">(任意)</span></p><textarea class="ft" rows="3" oninput="ANS.free[${i}]=this.value;window.saveAns&&saveAns()">${esc(ANS.free[i]||'')}</textarea></div>`).join('');}
+
+// ===== お悩み別:パーソナル分析(アプリだけに入る中身) =====
+// [東洋医学での見方, 関わる体質, 関わる五行, 関わる暮らしの質問, このまま続くと, アドバイス, ツボ, 食材, 医療機関のひと言, 主な滞り]
+const NAYD=[
+ ['東洋医学では、夜は「陰」の時間。心(しん)を落ち着かせる血やうるおいが足りないと頭が冴えて眠りが浅くなり、考えごとやストレスで気がのぼることも原因になります。',['血虚','陰虚','気滞'],['火','木'],[1,2,3,4,5,7,21,26,31],'疲れが抜けにくくなり、日中の集中力や気持ちの余裕にも影響しやすくなります。',['寝る1時間前から照明を落として、心と目を休ませる','夕方以降のカフェインを控える','眠れない夜は、無理に寝ようとせず、ゆっくり呼吸する'],['三陰交','神門','百会'],'なつめ・小松菜・牡蠣・百合根・温かいミルク','','R'],
+ ['疲れがとれないのは、元気のもと「気」をつくる脾(おなか)と、エネルギーをためる腎が弱っているサイン。休んでも回復しにくい状態です。',['脾虚','腎陽虚','血虚'],['土','水'],[1,2,11,13,19,22,23,27,30,31],'だるさが当たり前になり、冷えやむくみ、気持ちの落ち込みにもつながりやすくなります。',['疲れる前に休むことを合言葉にする','朝ごはんに温かいものを少しでもとる','湯船で体の芯から温める'],['足三里','腎兪','太渓'],'山いも・かぼちゃ・お米・鶏肉・黒豆','','R'],
+ ['目は「肝」とつながり、血によって養われています。目を使いすぎると血が消耗し、肝のめぐりも滞ります。',['血虚','気滞','陰虚'],['木'],[4,26,1,28],'首・肩のこりや頭痛、眠りの浅さにも広がりやすくなります。',['1時間に1回、遠くを見て目を休める','目元を蒸しタオルで温める','寝る前のスマホを早めに手放す'],['太衝','風池','睛明'],'クコの実・にんじん・ほうれん草・ブルーベリー・菊花茶','','R'],
+ ['頭は陽の気が集まる場所。気の滞りやのぼせ、血のめぐりの悪さ、余分な水が上にたまることで痛みが出ると考えます。痛む場所によって関わる経絡が変わります。',['気滞','血瘀','湿痰','血虚'],['木'],[4,26,24,7,1,29],'首肩のこりや眠りの質の低下とつながって、痛みが出やすいサイクルになりやすくなります。',['痛む場所(前頭部・側頭部・頭頂部・後頭部)を確かめておく','首・肩を温めて、ゆっくり回す','画面を見る時間をこまめに区切る'],['風池','合谷','太衝','百会'],'菊花茶・ミント・玉ねぎ・青魚','いつもと違う強い頭痛や、しびれ・ろれつが回らないなどを伴うときは、すぐに医療機関を受診してください。','M'],
+ ['首・肩は胆経・膀胱経・小腸経などが通る場所。気や血のめぐりが滞ったり、冷えで縮こまったりすると、こりとして固まります。',['気滞','血瘀'],['木','火'],[24,26,23,22,19,29],'頭痛や眼精疲労、腕のだるさ、眠りの浅さにつながりやすくなります。',['1時間に1回、肩を大きく回す','首元を冷やさないようにする','湯船に肩までつかる'],['肩井','風池','合谷'],'玉ねぎ・青魚・黒きくらげ・ねぎ','','M'],
+ ['背中には五臓六腑の気が注ぐ「兪穴」が並びます。張りやこりが出る高さで、疲れている臓腑がわかると考えます。',['気滞','血瘀','腎陽虚'],['木','水'],[24,23,19,26,31],'呼吸が浅くなり、関わる臓腑の疲れも続きやすくなります。',['肩甲骨を寄せて開くストレッチをする','深呼吸で背中をふくらませる','座りっぱなしを1時間で区切る'],['天宗','腎兪','委中'],'温かい汁物・しょうが・ねぎ','','M'],
+ ['腰は「腎の府」。腎の元気が不足したり、冷えや湿気で巡りが悪くなったりすると、だるさや痛みが出やすくなります。',['腎陽虚','血瘀','湿痰'],['水'],[24,22,23,19,20,29],'足の冷えやむくみ、疲れやすさにもつながりやすくなります。',['腰とお腹を冷やさないようにする(腹巻きも◎)','長く座ったら立ち上がって伸びる','湯船で腰まで温める'],['腎兪','委中','太渓'],'黒豆・くるみ・えび・山いも','足のしびれや力が入らない、強い痛みが続くときは、整形外科を受診してください。','M'],
+ ['お腹の張りは、気の流れが滞る「気滞」や、消化する力(脾)の弱りから。ストレスや早食い、冷たいものも影響します。',['気滞','脾虚','湿痰'],['土','木'],[13,8,14,12,18,31],'便通の乱れや食欲のムラ、イライラにつながりやすくなります。',['よく噛んで、ゆっくり食べる','おへそのまわりを時計回りにさする','冷たいもの・炭酸を控えめにする'],['足三里','太衝','中脘','天枢'],'大根・かぶ・柑橘の皮・しそ・ミント','','E'],
+ ['むくみは、余分な水がうまくさばけずにたまっている状態。水をめぐらせる脾・肺・腎の働きが関わります。',['湿痰','脾虚','腎陽虚'],['土','水'],[6,8,14,22,24,19,9],'体の重だるさや冷え、太りやすさにつながりやすくなります。',['冷たい飲みもの・甘いもの・塩分を控えめにする','白湯をこまめに飲む(飲まないほうがむくむことも)','ふくらはぎを下から上へさすり上げる'],['陰陵泉','足三里','太渓'],'はと麦・小豆・とうもろこし・冬瓜・きゅうり','','E'],
+ ['猫背は姿勢のくせだけでなく、気の不足(元気が出ない)や、胸のつかえ(気滞)のあらわれでもあると考えます。呼吸が浅くなり、肺の働きにも影響します。',['脾虚','気滞'],['金','土'],[24,26,23,22],'呼吸が浅くなり、首肩こり・疲れやすさ・気分の落ち込みにつながりやすくなります。',['1時間に1回、胸を開いて深呼吸する','スマホを目の高さに上げて見る','座るときは骨盤を立てる'],['中府','膻中','足三里'],'れんこん・大根・梨・白きくらげ','','M'],
+ ['更年期は、生命力をためる「腎」の働きがゆるやかに変化する時期。うるおい不足からのほてり、気の乱れからのイライラなどが出やすくなります。',['陰虚','腎陽虚','気滞','血虚'],['水','木'],[1,2,9,7,27,31,23],'眠りの浅さ、気持ちの揺らぎ、疲れやすさが重なりやすくなります。',['睡眠をいちばん大切にする','辛いもの・お酒・カフェインを控えめにする','自分のための時間を毎日少しでもつくる'],['太渓','三陰交','太衝'],'黒豆・黒ごま・山いも・豆乳・クコの実','つらさが強いときは、婦人科にも相談してください。','R'],
+ ['生理前後の不調は、肝の気の滞り(気滞)や血のめぐりの悪さ(血瘀)、冷えから。痛みやイライラ、むくみとして出ます。',['気滞','血瘀','血虚','腎陽虚'],['木','水'],[8,19,29,22,23,14,31],'毎月のつらさが当たり前になり、冷えや気持ちの揺らぎも強まりやすくなります。',['生理前は予定を詰めこまない','お腹と腰、足首を冷やさないようにする','生理中は湯船のかわりに足湯で温める'],['三陰交','血海','太衝'],'黒糖・しょうが・よもぎ・玉ねぎ・ジャスミン茶','痛みが強い・年々ひどくなるときは、婦人科を受診してください。','M'],
+ ['生理のリズムは、血をためる肝、生命力の腎、血をつくる脾のバランスで整うと考えます。疲れ・ストレス・冷え・睡眠不足で乱れやすくなります。',['血虚','気滞','腎陽虚','血瘀'],['木','水','土'],[1,2,11,27,31,30,8],'体の冷えや疲れやすさ、気持ちの揺らぎが続きやすくなります。',['寝る時間をなるべく一定にする','朝ごはんを大切にする','ストレスを感じたら深呼吸と散歩でゆるめる'],['三陰交','血海','太渓'],'なつめ・黒豆・レバー・ほうれん草','3ヶ月以上こない、出血が続くなどのときは、婦人科を受診してください。','R'],
+ ['東洋医学では、肝の気がのぼりやすい・熱がこもる・余分な水や脂がたまる・腎のうるおい不足などの体質と関わると考えます。',['気滞','湿熱','湿痰','陰虚'],['木','水'],[9,14,16,22,23,31,1],'暮らしのリズムが乱れると、体への負担が大きくなりやすくなります。',['塩分・お酒・脂っこいものを控えめにする','毎日歩く習慣をつくる','イライラをためこまない工夫をする'],['太衝','百会','足三里'],'玉ねぎ・トマト・セロリ・海藻・そば','血圧は、必ず医師の診察・治療を優先してください。お薬は自己判断でやめないでください。施術やセルフケアは、あくまで体を支えるサポートです。','M'],
+ ['心(しん)は気持ちを、肝は気のめぐりをつかさどります。血の不足や気の滞りで、不安やイライラ、落ち込みが出やすくなります。',['気滞','血虚','陰虚'],['木','火'],[1,2,4,27,28,30,31],'眠りの浅さや食欲のムラ、疲れやすさとつながって、さらに揺らぎやすくなります。',['朝の光を浴びて体内時計を整える','気持ちを書き出して外に出す','深くゆっくりした呼吸を1日数回する'],['神門','内関','太衝','百会'],'柑橘・ジャスミン茶・なつめ・小麦','つらさが2週間以上続く、眠れない日が続くときは、専門家や医療機関に相談してください。','R'],
+ ['余分な水や脂がたまる「湿痰」、消化・代謝する脾の弱り、気の滞りからくる食べすぎなどが関わると考えます。',['湿痰','脾虚','気滞','湿熱'],['土'],[13,14,16,12,22,23,6,1],'むくみや体の重さ、疲れやすさが続きやすくなります。',['よく噛んでゆっくり食べる','甘い飲みもの・間食を見直す','毎日歩く量を少し増やす'],['足三里','陰陵泉','天枢'],'はと麦・海藻・きのこ・ごぼう','','E'],
+ ['冷えは、体を温める陽気の不足や、血の不足、めぐりの悪さから。手足だけの冷えか、お腹や腰の芯の冷えかで原因が変わります。',['腎陽虚','血虚','血瘀','脾虚'],['水','火'],[8,19,20,22,23,29,11],'むくみや生理のトラブル、疲れやすさにつながりやすくなります。',['首・手首・足首の「3つの首」を温める','冷たい飲みものを温かいものに変える','湯船に10〜15分つかる'],['腎兪','太渓','三陰交'],'しょうが・ねぎ・シナモン・黒豆・根菜','','M'],
+ ['便秘には、熱やうるおい不足で乾くタイプ、気の滞りで出にくいタイプ、押し出す力が足りないタイプがあります。',['気滞','陰虚','脾虚','湿熱'],['金','土'],[6,10,15,18,22,23,13],'お腹の張りや肌荒れ、気分の重さにつながりやすくなります。',['朝の白湯1杯と朝ごはんで腸を起こす','野菜・海藻・きのこを毎食少しずつとる','おへそのまわりを時計回りにさする'],['天枢','足三里','合谷'],'海藻・きのこ・ごぼう・りんご・黒ごま','','E'],
+ ['肌は「肺」とつながり、血とうるおいで養われます。乾燥は血やうるおいの不足、吹き出ものは湿熱や胃腸の疲れから出やすいと考えます。',['陰虚','血虚','湿熱'],['金','土'],[6,1,14,16,18,9],'かゆみやくすみ、気分の落ち込みにもつながりやすくなります。',['睡眠と水分をしっかりとる','甘いもの・脂っこいもの・お酒を控えめにする','保湿はこすらずやさしくする'],['曲池','血海','三陰交'],'白きくらげ・梨・豆乳・はと麦・ごま','','E'],
+ ['食べたものをエネルギーに変える「脾胃」の弱り。考えすぎや冷たいもの、不規則な食事で疲れやすくなります。',['脾虚','湿痰','気滞'],['土'],[11,12,13,8,14,16,31],'元気がつくられにくくなり、疲れやすさやむくみ、気持ちの落ち込みにつながりやすくなります。',['温かく、消化のよいものを選ぶ','食事の時間をなるべく一定にする','食後に少し歩く'],['足三里','中脘','公孫'],'お粥・かぼちゃ・山いも・キャベツ・しょうが','','E'],
+ ['めまいは、血の不足や余分な水が上にたまること、気ののぼりから。耳は「腎」とつながり、低い耳鳴りは腎の弱り、高い耳鳴りは肝の高ぶりと考えます。',['血虚','湿痰','腎陽虚','気滞'],['水','木'],[1,2,31,6,9,26],'疲れや不安感が強まり、日常の動きにも影響しやすくなります。',['睡眠を最優先にする','冷たいもの・甘いものを控えめにする','急に立ち上がらないようにする'],['太渓','翳風','百会'],'黒ごま・山いも・クコの実・海藻','突然の強いめまい・聞こえにくさ・手足のしびれがあるときは、すぐに医療機関を受診してください。','R'],
+ ['朝のだるさは、眠りの質の低下や、元気(気)の不足、体にたまった余分な水(湿)が関わります。',['脾虚','湿痰','腎陽虚','血虚'],['土','水'],[1,2,3,4,12,9,28],'一日のスタートが重くなり、慢性的な疲れにつながりやすくなります。',['起きたらカーテンを開けて光を浴びる','起きてすぐ白湯を1杯飲む','夕食を早めに、軽めにする'],['足三里','百会','湧泉'],'しょうが・味噌汁・ねぎ・お米','','R'],
+];
+const AXN={R:'回復力',M:'巡り',E:'排出'},AXD={R:'睡眠・休息・余裕',M:'運動・入浴・冷え・日光',E:'水分・食事・お通じ'};
+const AXT={R:'眠りと休息で「回復する力」が足りていない状態。がんばりを支える土台が、少しすり減っています。まずは眠る時間と、自分のための時間を守ることから始めてみましょう。',
+ M:'体を動かし、温めて「巡らせる」習慣が少なめ。気・血・水が滞りやすく、こりや冷え、むくみにつながりやすい状態です。歩く・湯船・光を浴びる、を少しずつ増やしてみましょう。',
+ E:'水分・食事・お通じの「入れて出す」リズムが乱れぎみ。余分なものがたまりやすく、おなかや肌、むくみにサインが出やすい状態です。白湯と、ゆっくり食べることから始めてみましょう。'};
+const TIMT=['<b>朝に出やすい</b>のは、夜のあいだに元気を貯える力(腎)や、体を温める陽気が足りないサイン。','<b>夕方に出やすい</b>のは、一日で気(エネルギー)を使い切ってしまう「気の不足」のサイン。','<b>夜に出やすい</b>のは、体をうるおし落ち着かせる血やうるおい(陰)が足りないサイン。','<b>生理前に出やすい</b>のは、肝の気が滞りやすい(気滞)サイン。','<b>季節の変わり目に出やすい</b>のは、環境の変化に合わせる力(脾・肺)が揺らぎやすいサイン。','<b>疲れたときに出やすい</b>のは、もともとのエネルギー不足(虚)が背景にあるサイン。'];
+const RELT=['<b>温めると楽になる</b>のは、冷えがつらさを強めているサイン。','<b>動かすと楽になる</b>のは、気や血が滞って「たまっている(実)」サイン。','<b>休むと楽になる</b>のは、エネルギーが「足りない(虚)」サイン。','<b>食べると楽になる</b>のは、おなか(脾)の元気が足りず、エネルギー切れを起こしやすいサイン。','<b>お通じや汗が出ると楽になる</b>のは、余分なものが「たまっている(実)」サイン。'];
+const SINCET=['最近始まったつらさなので、ここ最近の暮らしや環境の変化が大きく関わっていそうです。早めに整えるほど、もどりやすい時期です。','ここ数ヶ月の暮らしのリズムが積み重なって出てきたサイン。習慣を整えることで、変化を感じやすい段階です。','つらさが続いて、体が慣れてしまっている状態。少しずつ、続けられるケアで整えていきましょう。','長く付き合ってきたつらさは、生まれ持った体質とも関わっていそう。体質を知って、上手に付き合う視点も大切です。'];
+const KNT=['寒がりタイプなので、温めるケアを土台にすると整いやすくなります。','暑がりタイプなので、熱をこもらせない工夫がおすすめです(辛いもの・お酒・長風呂は控えめに)。','寒さにも暑さにも弱いのは、体温を調整する力(陰陽のバランス)が揺らぎやすいサインです。'];
+function lifeScore(a){
+  const r={R:[0,0],M:[0,0],E:[0,0]},low=[];
+  LIFE.forEach(q=>{if(!q.ax)return;const v=a.life[q.n];if(v==null)return;const p=q.pts[v];r[q.ax][0]+=p;r[q.ax][1]+=4;if(p<=1)low.push({q,v,p});});
+  const tot=['R','M','E'].reduce((s,k)=>s+r[k][0],0),mx=['R','M','E'].reduce((s,k)=>s+r[k][1],0);
+  const pct=k=>r[k][1]?Math.round(r[k][0]/r[k][1]*100):null;
+  const ans=['R','M','E'].filter(k=>r[k][1]);
+  const lowest=ans.length?ans.reduce((m,k)=>pct(k)<pct(m)?k:m):null;
+  const s116=mx/4>=15?Math.round(tot/mx*116):null;
+  const judge=s116==null?'':s116>=93?'整っている':s116>=70?'ところどころお疲れ':s116>=46?'整えどき':'まずは1つから';
+  low.sort((x,y)=>x.p-y.p);
+  return {r,pct,lowest,s116,judge,low,answered:mx/4};
+}
+function ptInfo(n){for(const m of MERIDIANS)for(const p of m.pts)if(p[0]===n)return {n:p[0],yomi:p[1],loc:p[5],eff:p[6],warn:p[7],mer:m.name};return null;}
+function ptText(n){const t=ptInfo(n);if(!t)return '';return `<div class="ptx"><b>${t.n}</b> <small>${t.yomi}・${t.mer}</small>${t.warn?` <em>⚠ ${t.warn}</em>`:''}<p>📍 ${t.loc}</p><p>🌿 ${t.eff}</p></div>`;}
+function hasAns(a){return a&&(a.nay.length||Object.keys(a.life).length);}
+function renderLife(a,you){
+  const L=lifeScore(a);if(!L.answered)return '';
+  const bar=k=>{const p=L.pct(k);return `<div class="axr ${k===L.lowest?'lo':''}"><span>${AXN[k]}<small>${AXD[k]}</small></span><i><b style="width:${p||0}%"></b></i><em>${p==null?'-':p+'%'}</em></div>`};
+  const lowHtml=L.low.slice(0,6).map(x=>`<li><b>${x.q.k}</b>:${esc(x.q.opts[x.v])}<br><span class="tip">🌱 ${x.q.tip}</span></li>`).join('');
+  const fr=FREE.map((f,i)=>a.free[i]&&a.free[i].trim()?`<p class="frq"><b>${f[0]}</b>:「${esc(a.free[i].trim())}」</p>`:'').join('');
+  return `<div class="card"><h2>暮らしの状態(生活習慣アンケート)</h2>
+  ${L.s116!=null?`<div class="lsum"><div><b>${L.s116}</b><small>/116点</small></div><p>${you}の暮らしは<br><b class="jd">「${L.judge}」</b></p></div>`:`<p class="note">回答が少ないため、合計点は出していません。答えた質問から見た傾向です。</p>`}
+  <div class="axs">${['R','M','E'].map(bar).join('')}</div>
+  ${L.lowest?`<div class="box"><h4>いま滞りやすいのは「${AXN[L.lowest]}」</h4><p style="font-size:14px">${AXT[L.lowest]}</p></div>`:''}
+  ${lowHtml?`<div class="box"><h4>見直したい習慣</h4><ul class="lowl">${lowHtml}</ul></div>`:''}
+  ${a.kn&&a.kn<4?`<p class="note">🌡 ${KNT[a.kn-1]}</p>`:''}
+  ${fr?`<div class="box"><h4>${you}が教えてくれたこと</h4>${fr}</div>`:''}</div>`;
+}
+
+// 原因 → だからこうする
+const TADV={
+ '脾虚':'おなかが元気をつくれていない状態なので、まずは消化の負担を減らしてあげることが大切です。冷たいもの・生ものを控えめにして温かい汁物を1日1回、食事は15分以上かけてゆっくり味わってみましょう。',
+ '腎陽虚':'体を温める火が小さい状態なので、外から温めて、エネルギーを貯えてあげることが大切です。腹巻きで腰とおなかを温め、湯船に10〜15分つかってみましょう。黒豆・くるみ・えびなど、温める食材もおすすめです。',
+ '血虚':'血が足りない状態なので、「つくる」と「減らさない」の両方が大切です。血は眠っている間につくられるので、23時前に布団に入ることを目指してみましょう。目の使いすぎを控え、なつめ・ほうれん草・卵・赤身の肉や魚を取り入れるのもおすすめです。',
+ '陰虚':'うるおいが足りず熱がこもりやすい状態なので、うるおして、静かに冷ましてあげることが大切です。夜ふかしと辛いもの・お酒を少し控え、豆腐・白きくらげ・梨など、うるおす食材を取り入れてみましょう。',
+ '気滞':'エネルギーが渋滞している状態なので、流して発散してあげることが大切です。1日1回、深呼吸と、軽く汗ばむくらいの運動をしてみましょう。柑橘・しそ・ジャスミン茶など、香りのよいものも助けになります。',
+ '湿熱':'余分な水と熱がこもっている状態なので、出して冷ましてあげることが大切です。揚げもの・甘いもの・お酒を少し減らして、はと麦・きゅうり・緑豆もやしなどを取り入れてみましょう。',
+ '血瘀':'血のめぐりがゆっくりな状態なので、温めて動かしてあげることが大切です。同じ姿勢は1時間で区切って、玉ねぎ・青魚・黒きくらげなど、めぐらせる食材も取り入れてみましょう。',
+ '湿痰':'余分な水がたまりやすい状態なので、さばいて出してあげることが大切です。冷たい飲みもの・甘いもの・乳製品を少し控えて、歩いて軽く汗をかいてみましょう。小豆・はと麦・海藻もおすすめです。'};
+const ELCARE={'木':'目を使いすぎない、夜ふかししない、ため息が出たら深呼吸する――肝をいたわるこんな習慣を意識してみましょう。','火':'夜はスマホを早めに置いて心を静め、笑う時間や楽しい時間を意識してみましょう。心をいたわる習慣です。','土':'食事の時間をなるべく一定にして、冷たいもの・甘いものより温かいものを選んでみましょう。脾胃をいたわる習慣です。','金':'深い呼吸と保湿を大切にしてみましょう。大根・れんこん・梨など白い食材もおすすめです。肺をいたわる習慣です。','水':'腰と足首を冷やさず、早めに寝ることを心がけてみましょう。黒豆・ごま・海藻など黒い食材もおすすめです。腎をいたわる習慣です。'};
+const LWHY={1:'血も気も、眠っている間につくられます。睡眠が短いと回復が追いつきません。',2:'23時〜3時は、肝が血をきれいにして蓄える時間。この時間に眠っていることが回復のカギです。',3:'起きる時間がずれると体内時計が乱れ、自律神経のリズムが崩れやすくなります。',4:'寝る前に目を使うと血が消耗し、頭に気がのぼって眠りが浅くなります。',5:'長い昼寝は、夜の眠りを浅くしてリズムを乱します。',6:'水分が足りないと、うるおいや血が不足し、めぐりも悪くなります。',7:'カフェインは一時的に元気を出しますが、とりすぎると眠りとうるおいを奪います。',8:'冷たい飲みものは、おなか(脾胃)の火を弱め、冷えや水のたまりにつながります。',9:'お酒は体に熱と湿気をこもらせ、肝に負担をかけます。',10:'まとめ飲みは体がさばききれず、むくみや冷えの原因に。少しずつが基本です。',11:'朝7〜9時は胃が元気に働く時間。ここで食べないと、気(エネルギー)がつくられにくくなります。',12:'寝る直前に食べると胃腸が夜も働き続け、眠りが浅くなり朝のだるさにつながります。',13:'早食いはおなかに負担をかけ、張り・消化不良・食べすぎにつながります。',14:'甘いもののとりすぎは、体に余分な水(湿)をため込みます。',15:'野菜・海藻・きのこは、めぐりと出す力を助けます。',16:'外食は味が濃く油が多くなりがちで、湿や熱がたまりやすくなります。',18:'出すべきものが出ないと、体に熱や滞りがたまります。',19:'湯船は、気と血をめぐらせて冷えをとる、いちばん手軽なケアです。',20:'短すぎると芯まで温まらず、長すぎると逆に体力を消耗します。',21:'お風呂で上がった体温が下がるときに、自然な眠気がきます。',22:'歩くことは、全身の気・血・水をめぐらせる基本です。',23:'汗ばむくらいの運動は、滞りを流し、余分な水を出してくれます。',24:'長く座ると腰まわりの血のめぐりが止まり、こり・冷え・むくみの原因に。',26:'目と首を使い続けることで血が消耗し、首肩もこわばります。',27:'がんばり続けると気が張りつめ、めぐりが滞ります。ゆるめる時間が必要です。',28:'日の光は陽気を補い、体内時計を整えて、夜の眠りの質を上げます。',29:'冷房で体の表面が冷えると、めぐりが悪くなり、こりや冷えにつながります。',30:'休む日がないと、気も血も補われないまま使い続けることになります。',31:'余裕がないと気が滞り、眠り・胃腸・生理など全身に影響します。'};
+const TIMA=['起きてすぐ白湯を1杯飲み、カーテンを開けて朝の光を浴びて、体を起こしてあげましょう。','エネルギー切れになる前の15時ごろに、温かい飲みものでひと休みしてみましょう。夕方の予定は詰めこみすぎないのがおすすめです。','夕方以降は目と頭を休める時間にして、照明を落とし、早めに布団に入ってみましょう。','生理前の1週間は予定を詰めこまず、香りのよいお茶や深呼吸で、気をめぐらせてあげましょう。','季節が変わる2週間前から、睡眠と胃腸をいつも以上にいたわって備えておきましょう。','疲れ切ってから休むのではなく、疲れる前に休憩を予定に入れておきましょう。'];
+const RELA=['つらくなる前から温めておくのがおすすめです。腹巻き・湯船・温かい飲みものを習慣にしてみましょう。','同じ姿勢が続いたら肩や腰を回したり、毎日10分歩いたり、こまめに体を動かしてみましょう。','がんばりすぎる前に休む時間を「予定」に入れて、睡眠時間を守ってみましょう。','食事を抜かず、少量でも温かいものを3食に。間食より食事で補うのがポイントです。','白湯と野菜・海藻で出す力を助けて、軽く汗ばむ運動も取り入れてみましょう。'];
+const KNC=['冷えがあると、気も血もめぐりにくくなります。','熱がこもりやすく、うるおいを消耗しやすい体です。','体温を調整する力が揺らぎやすいサインです。'];
+const KNA=['首・手首・足首を冷やさず、飲みものは温かいものを選んで、湯船で芯から温めてみましょう。','辛いもの・お酒・長風呂は控えめにして、豆腐・きゅうり・梨など、うるおす食材を取り入れてみましょう。','冷やしすぎず温めすぎず、重ね着でこまめに調整してみましょう。季節の変わり目は特に、体をいたわってあげてください。'];
+const NAYA={
+ 9:{timT:['<b>デスクワーク中に気になる</b>のは、同じ姿勢が続いて背中の気と血が滞りやすいサイン。','<b>スマホを見るときに気になる</b>のは、目と首を使い続けて首肩がこわばりやすいサイン。','<b>疲れたときに気になる</b>のは、姿勢を支える気(エネルギー)が足りなくなるサイン。','<b>夕方に気になる</b>のは、一日で気を使い切ってしまうサイン。','<b>気分が落ちているときに気になる</b>のは、胸のつかえ(気滞)が姿勢にもあらわれているサイン。','<b>写真や鏡で気になる</b>のは、ふだんの姿勢のくせが定着しているサイン。'],
+  timA:['1時間に1回立ち上がって、胸を開く伸びをしてみましょう。','スマホを目の高さまで上げて見るように意識してみましょう。','疲れを感じたら、横になって背中を伸ばす時間をとってみましょう。','夕方に一度、深呼吸と肩回しでリセットしてみましょう。','胸を開いて深呼吸を3回。気持ちも姿勢も、少し上向きになります。','鏡の前で、耳・肩・腰が一直線になる姿勢を確かめてみましょう。']},
+ 12:{timT:['<b>忙しいときに乱れやすい</b>のは、気や血を使いすぎて「足りない」状態になりやすいサイン。','<b>ストレスで乱れやすい</b>のは、肝の気が滞りやすい(気滞)サイン。','<b>睡眠不足で乱れやすい</b>のは、血をつくる時間が足りていないサイン。','<b>冷えると乱れやすい</b>のは、お腹まわりの血のめぐりが冷えで滞りやすいサイン。','<b>季節の変わり目に乱れやすい</b>のは、環境の変化に合わせる力が揺らぎやすいサイン。','<b>体重が変わると乱れやすい</b>のは、エネルギーとうるおいのバランスが崩れやすいサイン。'],
+  timA:['忙しい時期こそ、睡眠時間だけは守ってみましょう。','気持ちを書き出したり、深呼吸や散歩をしたり、ためこまない工夫をしてみましょう。','23時台に布団に入ることを目標にしてみましょう。','お腹・腰・足首を冷やさないよう、腹巻きやレッグウォーマーを取り入れてみましょう。','季節の変わり目の前から、睡眠と食事をいつも以上に大切にしてみましょう。','急な食事制限は避けて、3食をバランスよくとることを意識してみましょう。'],
+  relT:['<b>温めると整いやすい</b>のは、冷えがリズムを乱しているサイン。','<b>動くと整いやすい</b>のは、めぐりの滞りが関わっているサイン。','<b>休むと整いやすい</b>のは、エネルギーや血が足りていないサイン。','<b>食事を整えると整いやすい</b>のは、血をつくるおなか(脾)の力がカギになっているサイン。','<b>お通じがよいと整いやすい</b>のは、「出す力」とリズムがつながっているサイン。'],
+  relA:['飲みものを温かいものにして、湯船の日を増やしてみましょう。','毎日10分でも、歩く時間をつくってみましょう。','がんばりすぎる前に休む時間を、予定に入れてみましょう。','朝ごはんを含めて、3食を少しずつでもとるように意識してみましょう。','朝の白湯と、野菜・海藻・きのこで、出すリズムを整えてみましょう。']},
+ 15:{timT:['<b>ストレスで増えやすい</b>のは、気の滞り(気滞)を、食べることで発散しようとしているサイン。','<b>食事が不規則だと増えやすい</b>のは、おなか(脾)のリズムが乱れて、代謝が落ちているサイン。','<b>運動が減ると増えやすい</b>のは、めぐりが落ちて、余分な水(湿)がたまりやすいサイン。','<b>睡眠不足で増えやすい</b>のは、回復が追いつかず、食欲のコントロールが乱れやすいサイン。','<b>生理前に増えやすい</b>のは、むくみや食欲の高まりが出やすい、肝と脾のゆらぎのサイン。','<b>寒い季節に増えやすい</b>のは、冷えで代謝が落ち、動く量も減りやすいサイン。'],
+  timA:['ストレスを感じたら、食べる前に深呼吸を3回。香りのよいお茶や散歩など、食べる以外の発散方法をひとつ持っておくのがおすすめです。','食事の時間をなるべくそろえて、朝ごはんを少しでも食べるところから始めてみましょう。','まずは1日+1,000歩から。エレベーターより階段、など小さな工夫で十分です。','睡眠時間を15分でも増やしてみましょう。よく眠れると、食欲も自然と落ち着きやすくなります。','生理前は甘いもの・塩分を少し控えめにして、温かい飲みものでほっとする時間をつくってみましょう。','寒い時期こそ湯船で温まって、体を冷やさない工夫をしてみましょう。温まると、めぐりも代謝も上がりやすくなります。'],
+  relT:['<b>温めると落ち着きやすい</b>のは、冷えで代謝が落ちているサイン。','<b>動くと落ち着きやすい</b>のは、めぐりが滞って、余分なものがたまっているサイン。','<b>よく眠れると落ち着きやすい</b>のは、回復力が体重のカギになっているサイン。','<b>食事を整えると落ち着きやすい</b>のは、おなか(脾)のリズムが体重に直結しているサイン。','<b>お通じがよいと落ち着きやすい</b>のは、「出す力」が体重のカギになっているサイン。'],
+  relA:['飲みものを温かいものにして、湯船の日を増やしてみましょう。','毎日10分でも、歩く時間をつくってみましょう。','睡眠を最優先に。寝る前のスマホを早めに置くところから始めてみましょう。','食事の時間をそろえて、よく噛んでゆっくり食べることを意識してみましょう。','朝の白湯と、野菜・海藻・きのこで、出すリズムを整えてみましょう。']},
+};
+const CA=(c,a)=>`<p class="ca">${c}${a?' '+a:''}</p>`;
+function nayCore(a,id,ctx){
+  const {you,r,sc,G}=ctx;const [nm]=NAY[id],D=NAYD[id];const [view,types,els,qs]=D;
+  const pairs=[];
+  let tops=[];
+  if(sc){tops=types.map(t=>[t,sc[TYPES.findIndex(x=>x.name===t)]]).filter(x=>x[1]>0).sort((x,y)=>y[1]-x[1]).slice(0,2);
+    tops.forEach(([t,v])=>{const T=TYPES.find(x=>x.name===t);pairs.push({k:'body',c:`<b>今のからだ</b>:体質チェックで「${t}」(${v}点)のサイン。『${T.catch}』――これが${nm}につながっていそうです。`,a:TADV[t],t});});}
+  els.forEach(e=>{const n=G[EL.indexOf(e)];let c='';
+    if(e===r.dayEl)c=`<b>生まれ持った体質</b>:${you}の中心の五行は「${e}」(${GOGYO[e].organ})。${nm}は、もともとサインが出やすいところとつながっています。`;
+    else if(n===0)c=`<b>生まれ持った体質</b>:命式に「${e}」がなく、${GOGYO[e].organ}がもともと手薄。無理が続くとサインが出やすいところです。`;
+    else if(n>=3)c=`<b>生まれ持った体質</b>:命式に「${e}」が${n}つと多く、${GOGYO[e].organ}に負担がかかりやすい素質です。`;
+    if(c)pairs.push({k:'el',c,a:ELCARE[e],e});});
+  const lows=qs.map(n=>{const q=LIFE.find(x=>x.n===n),v=a.life[n];return (v==null||!q||!q.ax)?null:{q,v,p:q.pts[v]}}).filter(x=>x&&x.p<=1).sort((x,y)=>x.p-y.p);
+  lows.slice(0,3).forEach(x=>pairs.push({k:'life',c:`<b>暮らし</b>:「${x.q.k}:${esc(x.q.opts[x.v])}」。${LWHY[x.q.n]||''}`,a:x.q.tip+'ことから始めてみましょう。',q:x.q}));
+  if(a.kn&&a.kn<4)pairs.push({k:'kn',c:`<b>体温のタイプ</b>:${KN[a.kn-1]}。${KNC[a.kn-1]}`,a:KNA[a.kn-1]});
+  return {pairs,lows,tops};
+}
+function renderNayami(a,ctx){
+  if(!a.nay.length)return '';
+  const {you,sc,kyo,jit}=ctx;const L=lifeScore(a);
+  const order=[a.nay[a.main]].concat(a.nay.filter((x,i)=>i!==a.main)).filter(x=>x!=null);
+  const html=order.map((id,ix)=>{
+   const main=ix===0,[nm,ic]=NAY[id],D=NAYD[id],d=a.det[id]||{s:null,since:0,tim:[],rel:[]};
+   const [view,types,els,qs,risk,adv,pts,food,flag,ax]=D;
+   const {pairs,lows,tops}=nayCore(a,id,ctx);
+   // 原因→だから(生まれ持った体質→今のからだ→暮らし→体温の順)
+   const ord={el:0,body:1,life:2,kn:3};pairs.sort((x,y)=>ord[x.k]-ord[y.k]);
+   const shown=main?pairs:[pairs.find(x=>x.k==='body'),pairs.find(x=>x.k==='life')||pairs.find(x=>x.k==='el')].filter(Boolean);
+   const causeHtml=shown.length?shown.map(x=>CA(x.c,x.a)).join(''):`<p>今回の回答からは、はっきりした原因は見えにくい状態です。カウンセリングでくわしくお聞きしますね。</p>`;
+   // あなたの出方 → だから
+   const an=[];
+   if(d.since)an.push(CA(SINCET[d.since-1],''));
+   const OV=NAYA[id]||{};
+   d.tim.forEach(t=>an.push(CA((OV.timT||TIMT)[t],(OV.timA||TIMA)[t])));
+   d.rel.filter(x=>x<5).forEach(x=>an.push(CA((OV.relT||RELT)[x],(OV.relA||RELA)[x])));
+   if(sc&&!OV.relT&&d.rel.some(x=>x<5)){const relKyo=d.rel.some(x=>x===0||x===2||x===3),relJit=d.rel.some(x=>x===1||x===4),bk=kyo>=jit;
+     if((relKyo&&bk)||(relJit&&!bk))an.push(CA(`体質チェックで「${bk?'足りない(虚)':'たまっている(実)'}」に傾いていた結果とも重なります。`,bk?'まずは「補う・休む・温める」を優先してみましょう。':'まずは「流す・動かす・出す」を優先してみましょう。'));
+     else if(relKyo||relJit)an.push(CA(`体質チェックでは「${bk?'足りない(虚)':'たまっている(実)'}」寄りでした。両方の面があります。`,'補いながらめぐらせるケアがおすすめです。休む日と動く日を交互にしてみましょう。'));}
+   // このまま続くと(原因を受けて)
+   const rk=[tops[0]?`『${tops[0][0]}』のサイン`:'',lows[0]?`「${lows[0].q.k}」の習慣`:''].filter(Boolean).join('と');
+   // まずはこの3つ(原因に対する具体策から優先)
+   const first=[...lows.map(x=>x.q.tip),...(tops[0]?[]:[]),...adv].filter((v,i,s)=>s.indexOf(v)===i).slice(0,3);
+   const s=d.s;const g=(k)=>s==null?'':`つらさ ${s} → <b>${Math.max(0,k)}</b>`;
+   const q35=(a.free[2]||'').trim();
+   const goals=[['2週間',g(s-1),`「${first[0]}」が、意識しなくてもできるようになる`],['1ヶ月',g(s-3),`${first[1]?`「${first[1]}」も習慣になり、`:''}セルフケアのツボを1日1回続けられている`],['3ヶ月',g(Math.max(Math.min(1,s),Math.min(3,s-4))),q35?`「${esc(q35.slice(0,60))}${q35.length>60?'…':''}」に近づいている`:`「${nm}」が気にならない日が、ふつうになっている`]];
+   const tsCards=main?pts.filter(p=>TSUBO[p]).map(tsuboCard).join('')+`<div class="ptxs">${pts.filter(p=>!TSUBO[p]).map(ptText).join('')}</div>`:`<div class="ptxs">${pts.slice(0,2).map(ptText).join('')}</div>`;
+   const chips=[s!=null?`つらさ ${s}/10`:'',d.since?SINCE[d.since-1]:'',...d.tim.map(t=>tOpt(id)[t])].filter(Boolean).map(c=>`<span class="tagt">${c}</span>`).join('');
+   return `<div class="card nay ${main?'main':''}"><h2>${ic} ${nm}${main?'<span class="mainb">いちばんのお悩み</span>':''}</h2>
+   <div class="chips">${chips}</div>
+   ${s!=null?`<div class="sv"><i><b style="width:${s*10}%"></b></i></div>`:''}
+   <div class="why"><h4>🌿 東洋医学ではこう考えます</h4><p>${view}</p></div>
+   <div class="why"><h4>🔍 考えられる原因と、整えるヒント</h4>${causeHtml}</div>
+   ${main&&an.length?`<div class="why"><h4>🧭 ${you}の${nm}の出方から</h4>${an.join('')}</div>`:''}
+   ${main?`<div class="why"><h4>⏳ このまま続くと</h4><p>${rk?rk+'がこのまま続くと、':'今のまま無理を重ねると、'}${risk}今のうちに、少しずつ整えていきましょう。</p></div>`:''}
+   ${main?`<div class="box"><h4>💡 まずはこの3つから</h4>${li(first,'care')}</div>`:''}
+   ${main?`<div class="box"><h4>🎯 ゴール設定</h4><div class="goal">${goals.map(([a2,b,c])=>`<div><span class="gp">${a2}</span><p>${b?b+'<br>':''}${c}</p></div>`).join('')}</div></div>`:`<div class="box"><h4>🎯 1ヶ月のゴール</h4><p style="font-size:14px">${g(s-3)?g(s-3)+'/':''}「${first[0]}」が習慣になっている</p></div>`}
+   <div class="box"><h4>🤲 セルフケア</h4>${tsCards}<p style="font-size:13.5px;margin-top:6px">🍽 おすすめの食材:${food}</p></div>
+   ${flag?`<p class="flag">⚠ ${flag}</p>`:''}</div>`;
+  });
+  return {main:html[0]||'',rest:html.slice(1).join('')};
+}
+// ---- 総合的な分析・改善ステップ・あなたへのメッセージ ----
+function renderSogo(a,ctx){
+  if(!hasAns(a))return '';
+  const {you,r,sc,G,N,top,kyo,jit}=ctx;const L=lifeScore(a);
+  const order=[a.nay[a.main]].concat(a.nay.filter((x,i)=>i!==a.main)).filter(x=>x!=null);
+  const mid=order[0],mnm=mid!=null?NAY[mid][0]:'',md=mid!=null?(a.det[mid]||{}):{};
+  const de=r.dayEl,t0=top&&top[0];
+  const mc=mid!=null?nayCore(a,mid,ctx):{tops:[]};const mt=mc.tops[0]?TYPES.find(x=>x.name===mc.tops[0][0]):t0;
+  // 総合分析
+  const P=[];
+  P.push(`${you}の生まれ持った体質の中心は「${de}」。『${N.catch}』で、からだでは「${GOGYO[de].organ}」(${GOGYO[de].theme})にサインが出やすい体質です。${EL.filter((e,i)=>G[i]===0).length?`命式には「${EL.filter((e,i)=>G[i]===0).join('・')}」がなく、ここはもともと手薄なところ。`:''}`);
+  if(t0)P.push(`今のからだは「${t0.name}」=『${t0.catch}』のサインがいちばん強く、全体として${kyo>jit?'エネルギーやうるおいが「足りない」':kyo<jit?'めぐりが滞って「たまっている」':'「足りない」と「たまっている」の両方がある'}状態です。`);
+  if(L.lowest)P.push(`暮らしでは「${AXN[L.lowest]}(${AXD[L.lowest]})」が${L.pct(L.lowest)}%といちばん低く、${L.low[0]?`特に「${L.low[0].q.k}:${esc(L.low[0].q.opts[L.low[0].v])}」が気になるところです。`:'ここが整えどきです。'}`);
+  if(mnm){const rel=order.filter(id=>t0&&NAYD[id][1].includes(t0.name)).map(id=>NAY[id][0]);
+    P.push(`生まれ持った体質に、今のからだの状態と暮らしのくせが重なって、いちばんのお悩み「${mnm}」${md.s!=null?`(つらさ${md.s})`:''}として表に出てきている、と考えられます。${mt&&t0&&mt!==t0?`「${mnm}」には、特に『${mt.name}』(${mt.catch})が関わっています。`:''}${rel.length>1?`「${rel.join('」「')}」は、同じ『${t0.name}』の流れから出ている可能性が高く、根っこを整えれば一緒に軽くなっていくはずです。`:''}`);}
+  // ステップ
+  const lowAx=L.lowest?L.low.filter(x=>x.q.ax===L.lowest).slice(0,2):[];
+  const s1=lowAx.length?lowAx.map(x=>x.q.tip):(L.low.slice(0,2).map(x=>x.q.tip));
+  const mpts=mid!=null?NAYD[mid][6]:[];
+  const steps=[
+   ['STEP 1','はじめの2週間',L.lowest?`暮らしの「${AXN[L.lowest]}」を立て直す`:'暮らしのリズムを整える',L.lowest?AXT[L.lowest].split('。').slice(-2).join('。'):'',s1.length?s1:['寝る時間と起きる時間をそろえる']],
+   ['STEP 2','1ヶ月',mt?`「${mt.name}」の体質ケアで、根っこを整える`:`「${mnm}」のセルフケアを続ける`,mt?TADV[mt.name]:'',[mpts[0]?`${mnm}に合うツボ「${mpts[0]}」を1日1回`:'',...(mt?mt.point.slice(0,1):[])].filter(Boolean)],
+   ['STEP 3','3ヶ月',`生まれ持った「${de}」の体質と、上手に付き合う`,ELCARE[de],[(a.free[2]||'').trim()?`「${esc(a.free[2].trim().slice(0,50))}」の姿を、毎日少しずつ`:'からだの声に気づいたら、早めに休む・整えるを習慣に','月に1回、La*Bellで今の状態をチェック']]];
+  const stepHtml=steps.map(([n,t,h,d,l],i)=>`<div class="step"><div class="no">${i+1}</div><div><h4><span class="gp2">${t}</span>${h}</h4>${d?`<p>${d}</p>`:''}${li(l,'care')}</div></div>`).join('');
+  // あなたへのメッセージ
+  const q33=(a.free[0]||'').trim(),q35=(a.free[2]||'').trim();
+  const nq=Object.keys(a.life).length;
+  const msg=`<p>この結果は、${you}の生年月日から読みとった生まれ持った体質、${sc?'22項目のからだのチェック、':''}${nq?`暮らしの${nq}の質問、`:''}そして${mnm?`「${order.map(id=>NAY[id][0]).join('」「')}」というお悩みの`:''}回答を、ひとつずつ重ね合わせて、<b>${you}のためだけに</b>まとめたものです。</p>
+  <p>同じ生年月日の人はいても、同じからだ・同じ暮らし・同じお悩みを持つ人は、${you}のほかにいません。だからこそ、ここに書いたことは${you}にしか当てはまらない、${you}だけの地図です。</p>
+  ${q33?`<p>「${esc(q33.slice(0,60))}」を続けていること、本当に素敵です。それは${you}が自分のからだを大切にしてきた証で、これからの土台になります。</p>`:''}
+  ${q35?`<p>「${esc(q35.slice(0,80))}」── その姿に近づけるよう、La*Bellが一緒に伴走します。</p>`:''}
+  <p>全部を一度に変えなくて大丈夫。まずはSTEP 1のひとつから、始めてみましょう。からだは、手をかけた分だけちゃんと応えてくれます🌿</p>
+  <p class="sig">La*Bell Holistic Salon</p>`;
+  return `<div class="card sogo"><h2>🌸 総合的な分析</h2>${P.map(p=>`<p>${p}</p>`).join('')}</div>
+  <div class="card"><h2>🌿 ${mnm?`「${mnm}」をやわらげるための3つのステップ`:'整えるための3つのステップ'}</h2>${stepHtml}</div>
+  <div class="card letter"><h2>✉️ ${you}へ</h2>${msg}</div>`;
+}
+
+// ===== 算命学:これからの12ヶ月のリズム(月の干支 × 日干) =====
+const M_STAR={'貫索星':'自分のペースを守る月','石門星':'人とのつながりが広がる月','鳳閣星':'楽しむ・ゆるむ月','調舒星':'感性が冴える、ひとり時間の月','禄存星':'人のために動ける月','司禄星':'コツコツ整え、蓄える月','車騎星':'行動力が高まる月','牽牛星':'きちんと整える月','龍高星':'新しいことを吸収する月','玉堂星':'学び・振り返りの月'};
+const M_EN={'天馳星':1,'天極星':2,'天報星':3,'天胡星':4,'天庫星':5,'天印星':6,'天恍星':7,'天堂星':8,'天貴星':9,'天南星':10,'天禄星':11,'天将星':12};
+const M_SEASON={'木':['春','肝'],'火':['夏','心'],'土':['土用','脾'],'金':['秋','肺'],'水':['冬','腎']};
+const M_REL={
+ same:['🌿','あなたの五行と同じ季節','のびのび動ける一方で、張りつめやすい時期。ゆるめる時間も意識してみましょう。'],
+ genMe:['🌸','季節が味方してくれる','整いやすく、ケアの効果も感じやすい時期。新しい習慣を始めるのにもおすすめです。'],
+ iGen:['🫧','エネルギーを外に使いやすい','動けるぶん消耗しやすい時期。いつもより早めに休んでみましょう。'],
+ iCtrl:['🌿','がんばりがききやすい','無理がきくぶん、疲れをためやすい時期。予定を詰めこみすぎないようにしてみましょう。'],
+ ctrlMe:['🫧','季節の影響を受けやすい','不調が出やすい時期。睡眠と食事をいつも以上にいたわってあげましょう。']};
+const M_CARE={'木':'のびのび体を動かして、目と気持ちを休めてあげましょう。','火':'暑さで消耗しやすいので、夜は静かに心を落ち着けてあげましょう。','土':'季節の変わり目。胃腸をいたわり、冷たいもの・甘いものは控えめにしてみましょう。','金':'乾燥に気をつけて、深い呼吸と保湿を大切にしてみましょう。','水':'冷えに気をつけて、早寝と湯船でエネルギーを貯えましょう。'};
+function jdToJST(jd){const t=new Date((jd-2440587.5)*864e5+9*3600e3);return [t.getUTCFullYear(),t.getUTCMonth()+1,t.getUTCDate()];}
+function rhythm12(r,from){
+  const ds=r.day[0],dsi=STEMS.indexOf(ds),tc=r.tenchusatsu;
+  const t=from||new Date();const y=t.getFullYear(),m=t.getMonth()+1,d=t.getDate();
+  const jd=jdFromDate(y,m,d,23.99-9),lon=sunLon(jd);
+  let k=Math.floor(((lon-315+360)%360)/30),target=(315+30*k)%360;
+  let tj=findTerm(target,jd-((lon-target+360)%360)*365.2422/360);
+  if(jstDayNumber(tj)>jstDayNumber(jd)){k=(k+11)%12;target=(315+30*k)%360;tj=findTerm(target,tj-30);}
+  const out=[];
+  for(let i=0;i<12;i++){
+    if(i){target=(target+30)%360;tj=findTerm(target,tj+30.4);}
+    const [sy,sm,sd]=jdToJST(tj);
+    const [cy,cm,cd]=jdToJST(tj+3);const mp=calc(cy,cm,cd).month;
+    const st=mp[0],br=mp[1],bi=BRANCHES.indexOf(br);
+    const sEl=EL_NAME[BRANCH_EL[bi]];
+    const star=mainStar(ds,st),sub=subStar(dsi,bi),en=M_EN[sub];
+    const rel=relation(r.dayEl,sEl);
+    const tcs=tc.includes(br);
+    out.push({sy,sm,sd,kan:mp,star,sub,en,sEl,rel,tcs,theme:M_STAR[star]});
+  }
+  return out;
+}
+function renderRhythm(r,you){
+  const R=rhythm12(r);
+  const good=R.filter(x=>!x.tcs&&x.en>=7&&(x.rel==='genMe'||x.rel==='same')).slice(0,4);
+  const care=R.filter(x=>x.tcs||x.rel==='ctrlMe');
+  const lab=x=>`${x.sm}月`;
+  const rows=R.map(x=>{const [ic,rl]=M_REL[x.rel];return `<div class="mr ${x.tcs?'tc':''}">
+   <div class="mm"><b>${x.sm}月</b><small>${x.sm}/${x.sd}〜</small></div>
+   <div class="mk">${x.kan}<small>${M_SEASON[x.sEl][0]}・${x.sEl}</small></div>
+   <div class="mt"><p><b>${x.theme}</b>${x.tcs?'<span class="tcb">天中殺</span>':''}</p><p class="ms">${ic} ${rl}</p></div>
+   <div class="me"><i><b style="width:${x.en/12*100}%"></b></i><small>${x.sub}</small></div></div>`}).join('');
+  const tcsM=R.filter(x=>x.tcs);
+  return `<p class="note">生まれ持った日干「${r.day[0]}」と、毎月の干支を重ねて見た、${you}のこれからの1年のリズムです。バーは、その月のエネルギーの強さ(十二大従星)です。</p>
+  <div class="mrs">${rows}</div>
+  <div class="mrsum">
+  ${tcsM.length?`<div class="box"><h4>🌙 天中殺の月(${tcsM.map(lab).join('・')})</h4><p style="font-size:14px">${r.tenchusatsu}天中殺の${you}にとって、エネルギーが少し空回りしやすい時期です。新しいことを大きく始めるより、からだを整え、手入れをするのにおすすめの月。この時期の前から、少しずつ整えておきましょう。</p></div>`:''}
+  ${good.length?`<div class="box"><h4>🌸 整いやすく、動きやすい月(${good.map(lab).join('・')})</h4><p style="font-size:14px">季節が${you}の五行の味方をしてくれて、エネルギーも高めの時期。新しい習慣を始めたり、体質改善に取り組んだりするのにおすすめです。</p></div>`:''}
+  ${care.filter(x=>!x.tcs).length?`<div class="box"><h4>🫧 いたわりたい月(${care.filter(x=>!x.tcs).map(lab).join('・')})</h4><p style="font-size:14px">${M_SEASON[care.filter(x=>!x.tcs)[0].sEl][0]}の五行が${you}の「${r.dayEl}」をおさえる時期です。${M_CARE[care.filter(x=>!x.tcs)[0].sEl]}</p></div>`:''}
+  </div>
+  <p class="note">※ 月のリズムは、算命学の考え方にもとづく「目安」です。月運の見方は流派によって異なります。</p>`;
+}
+
+// ---- アプリ側:読み込み・手入力 ----
+const AKEY='labell_app_ans_v1';
+// お客様どうしの回答が混ざらないよう、アプリ側では保存しません(再読み込みでリセット)
+function saveAns(){}
+function ansSummary(){
+  if(!hasAns(ANS))return '';
+  const L=lifeScore(ANS);
+  return `✅ ${ANS.name?esc(ANS.name)+' 様 ・ ':''}お悩み:${ANS.nay.map(id=>NAY[id][0]).join('・')||'なし'} ・ 生活習慣 ${Object.keys(ANS.life).length}/32問${L.s116!=null?`(${L.s116}/116)`:''}`;
+}
+function refresh(){
+  const m=$('manual');
+  if(m&&$('mandet').open){
+    const y=window.scrollY;
+    m.innerHTML=`<div class="mansec"><h4>お悩み</h4>${rNay()}</div><div class="mansec"><h4>お悩みのくわしいこと</h4>${rDet()}</div>
+    <div class="mansec"><h4>体温のタイプ</h4>${rKN()}<p class="note">22項目のからだのチェックは、下の「今の体のチェック」で入力します。</p></div>
+    ${lifeSecs().map(sec=>`<div class="mansec"><h4>${sec}</h4>${rLife(sec)}</div>`).join('')}
+    <div class="mansec"><h4>自由記述</h4>${rFree()}</div>`;
+    try{window.scrollTo(0,y);}catch(e){}
+  }
+  const st=$('ansst');if(st&&!st.dataset.msg){st.className='ansst ok';st.innerHTML=ansSummary();}
+  saveAns();
+}
+function loadAns(){
+  const st=$('ansst');const a=parseMessage($('ansin').value);
+  if(!a){st.className='ansst ng';st.dataset.msg=1;st.textContent='回答コードが見つからないか、途中で切れています。メッセージ全体をコピーして貼りつけてください。';return;}
+  delete st.dataset.msg;ANS=a;
+  if(a.name)$('name').value=a.name;
+  if(a.birth)$('birth').value=a.birth;
+  CHK=a.chk.slice();drawChecks();refresh();
+  run();
+}
+function clearAns(){ANS=newAns();$('ansin').value='';const st=$('ansst');delete st.dataset.msg;st.textContent='';
+  CHK=new Array(22).fill(false);drawChecks();$('name').value='';refresh();}
+document.addEventListener('DOMContentLoaded',()=>refresh());
+function buildAres(you){
+  const L=window.LAST;
+  document.body.classList.toggle('ha',!!hasAns(ANS));
+  if(!hasAns(ANS)){$('ares').style.display='none';return;}
+  $('ares').style.display='block';
+  $('liferes').innerHTML=renderLife(ANS,you);
+  const R=renderNayami(ANS,{you,r:L.r,sc:L.sc,G:L.G,N:L.N,kyo:L.kyo,jit:L.jit})||{main:'',rest:''};
+  $('nayres').innerHTML=R.main;$('nayres2').innerHTML=R.rest;
+  $('g6').style.display=$('liferes').innerHTML?'':'none';
+  $('g7').style.display=R.main?'':'none';$('g8').style.display=R.rest?'':'none';
+  $('sogores').innerHTML=renderSogo(ANS,{you,r:L.r,sc:L.sc,G:L.G,N:L.N,top:L.top,kyo:L.kyo,jit:L.jit});
 }
 
 function run(){
@@ -1336,7 +1805,7 @@ function run(){
   $('radar').innerHTML=radarSVG(sc)+`<p class="note" style="text-align:center">水色=足りないタイプ(虚) ・ オレンジ=たまっているタイプ(実)</p>`;
   $('kyojitsu').innerHTML=`<div class="box"><h4>「足りない」と「たまっている」のバランス</h4>
    <div class="kj"><span style="width:${kyo/tot*100}%;background:#8cc8e8"></span><span style="width:${jit/tot*100}%;background:#f3b49a"></span></div>
-   <p style="font-size:14px">${kyo>jit?'今は<b>エネルギーやうるおいが「足りない」</b>ほうに傾いています。補う・休む・あたためるケアが合います。':kyo<jit?'今は<b>めぐりが滞って「たまっている」</b>ほうに傾いています。流す・動かす・すっきりさせるケアが合います。':'「足りない」と「たまっている」が同じくらい。補いながら、めぐらせるケアを。'}</p></div>`;
+   <p style="font-size:14px">${kyo>jit?'今は<b>エネルギーやうるおいが「足りない」</b>ほうに傾いています。補う・休む・あたためるケアが合います。':kyo<jit?'今は<b>めぐりが滞って「たまっている」</b>ほうに傾いています。流す・動かす・すっきりさせるケアが合います。':'「足りない」と「たまっている」が同じくらい。補いながら、めぐらせるケアがおすすめです。'}</p></div>`;
   const sigs=ITEMS.filter((t,i)=>CHK[i]&&TABLE[i][TYPES.indexOf(top[0])]>0);
   $('mtype').innerHTML=(top.length>1?`<p class="note">${top.map(t=>t.name).join('・')}が同じスコアです</p>`:'')+top.map(t=>{
    const ti=TYPES.indexOf(t),s=ITEMS.filter((x,i)=>CHK[i]&&TABLE[i][ti]>0);
@@ -1356,7 +1825,7 @@ function run(){
    `<div class="box"><h4>今日からの1日の過ごし方</h4><div class="day">${K.day.map(([a,b])=>`<b>${a}</b><span>${b}</span>`).join('')}</div></div>
    <div class="box"><h4>気をつけたい季節</h4><p style="font-size:14px">${K.season}</p></div>`;
  }
- buildKarte();buildIntake();
+ $('mrhythm').innerHTML=renderRhythm(r,you);buildAres(you);buildKarte();buildIntake();
  $('result').style.display='block';$('result').scrollIntoView({behavior:'smooth'});
 }
 </script></body></html>
