@@ -119,15 +119,26 @@ function decodeAns(code){
 }
 // LINEのメッセージ全体から読み込む
 function parseMessage(txt){
-  const m=(txt||'').match(/E1[0-9A-Za-z\-_]{60,}/);if(!m)return null;
+  txt=(txt||'').replace(/\r/g,'');
+  const m=txt.match(/E1[0-9A-Za-z\-_]{60,}/);if(!m)return null;
   const a=decodeAns(m[0]);if(!a)return null;
-  const nm=txt.match(/お名前[::]\s*(.+)/);if(nm)a.name=nm[1].trim();
-  FREE.forEach((f,i)=>{const re=new RegExp('Q'+(33+i)+'[^::\\n]*[::]\\s*([\\s\\S]*?)(?=\\nQ3[3-5]|\\n―|$)');const r=txt.match(re);if(r){const v=r[1].trim();a.free[i]=v==='なし'?'':v;}});
+  const nm=txt.match(/お名前[::]\s*(.+)/);if(nm)a.name=nm[1].trim().replace(/\s*様$/,'');
+  const rx=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+  FREE.forEach((f,i)=>{
+    let r=txt.match(new RegExp('📝 ?'+rx(f[0])+'\\n([\\s\\S]*?)(?=\\n\\s*\\n📝|\\n\\s*\\nご回答|$)'));
+    if(!r)r=txt.match(new RegExp('Q'+(33+i)+'[^::\\n]*[::]\\s*([\\s\\S]*?)(?=\\nQ3[3-5]|\\n―|$)'));
+    if(r){const v=r[1].trim();a.free[i]=v==='なし'?'':v;}});
   return a;
 }
 function buildMessage(a){
-  let t=`【La*Bell 事前アンケート】\nお名前:${a.name||''}\n回答コード:${encodeAns(a)}\n―――――\n`;
-  FREE.forEach((f,i)=>{t+=`Q${33+i} ${f[0]}:${(a.free[i]||'').trim()||'なし'}\n`;});
+  const nums='①②③',b=(a.birth||'').split('-');
+  const order=[a.nay[a.main]].concat(a.nay.filter((x,i)=>i!==a.main)).filter(x=>x!=null);
+  let t=`【La*Bell 事前アンケート】\n回答コード:${encodeAns(a)}\n\n`;
+  t+=`🌸 お名前:${(a.name||'').trim()} 様\n`;
+  if(b.length===3)t+=`🎂 生年月日:${+b[0]}年${+b[1]}月${+b[2]}日\n`;
+  if(order.length)t+=`🌿 お悩み\n`+order.map((id,k)=>{const d=a.det[id]||{};return ` ${nums[k]} ${NAY[id][0]}${d.s!=null?`(つらさ${d.s})`:''}`}).join('\n')+'\n';
+  FREE.forEach(f=>{t+=`\n📝 ${f[0]}\n${(a.free[FREE.indexOf(f)]||'').trim()||'なし'}\n`;});
+  t+=`\nご回答ありがとうございました🌿`;
   return t;
 }
 // ---- 入力画面のパーツ ----
